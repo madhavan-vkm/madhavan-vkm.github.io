@@ -1,292 +1,448 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Madhavan V – Core Network Expert</title>
-<meta name="description" content="Madhavan V – Senior Core Network Expert: Packet Core, PCRF/PCEF, Diameter, Ericsson Charging, OSS/BSS service assurance and telecom security. 18+ years. Open to Netherlands / EU relocation.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE: confident senior engineer, calm and precise.
-   IDEA: a live core-network signal path – the page reads like an operator's network map.
-   PICTURE: RAN → packet core → policy & charging → OSS probes chain, packets flowing, EU operators at the edge.
-   COLOUR and TYPE: ice ground, deep ink, one azure-blue accent with raised 3D surfaces; Plus Jakarta Sans titles, Inter body.
-   LAYOUT: full-width bands, hero with map, metrics row, skills bars, timeline, project cards, credentials, contact. */
-:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f4f8);--soft:light-dark(#3d5c68,#9fc2cd);--panel:light-dark(#ffffff,#0b3040);--line:light-dark(#b9dbe6,#1d4a5c);--pink:light-dark(#1565d8,#4fb3ff);--grad:linear-gradient(180deg,#3d9bff 0%,#1468dc 55%,#0b4fb0 100%);--d3:inset 0 1px 0 rgba(255,255,255,.75),0 1px 2px rgba(6,34,46,.08),0 8px 16px -8px rgba(6,34,46,.18),0 26px 44px -24px rgba(6,34,46,.42);--node:light-dark(#06222e,#dff1f7);--nodeink:light-dark(#dff1f7,#06222e)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;font-feature-settings:"cv11","ss01","ss03";-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
-h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.022em;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
-h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
-a{color:inherit}
-.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.lead{color:var(--soft);max-width:68ch;margin:0 0 28px}
-/* nav */
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:12px max(5vw,16px);flex-wrap:wrap}
-.logo{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;font-weight:800;font-size:19px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}.logo i{font-style:normal;display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#06222e;color:#fff;font-size:15px;background:linear-gradient(160deg,#0f4a63,#06222e);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),inset 0 -3px 0 #3d9bff,0 6px 12px -6px rgba(6,34,46,.6)}
-.logo b{color:var(--pink)}
-.links{display:flex;gap:4px;flex-wrap:wrap}
-.links a{text-decoration:none;padding:8px 10px;border-radius:8px;font-size:15px;color:var(--soft)}
-.links a:hover,.links a:focus-visible{color:var(--ink);background:var(--panel)}
-.btn{box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 8px 18px -12px rgba(0,0,0,.45);display:inline-flex;align-items:center;min-height:46px;padding:0 22px;transition:transform .15s,box-shadow .15s;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:15px;cursor:pointer}
-.btn.hot{background:var(--grad);border-color:#0b4fb0;color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -2px 0 rgba(0,0,0,.18),0 4px 0 #093f8c,0 14px 24px -10px rgba(11,79,176,.65)}.btn.hot:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 1px 0 #093f8c,0 6px 12px -8px rgba(11,79,176,.6)}.btn:hover{transform:translateY(-1px)}
-.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
-/* hero */
-.heroband{--bg:#06222e;--ink:#eef8fb;--soft:#a9c9d3;--panel:#0c3344;--line:#1f4f62;--pink:#5cb8ff;--node:#e6f4f8;--nodeink:#06222e;background:radial-gradient(1100px 520px at 85% 10%,rgba(61,155,255,.22),transparent 60%),radial-gradient(900px 600px at 0% 100%,rgba(57,170,200,.18),transparent 60%),#06222e;color:var(--ink);padding-top:clamp(48px,7vw,104px);padding-bottom:clamp(48px,7vw,104px)}
-.heroband .btn{border-color:rgba(255,255,255,.55)}
-.heroband .facts li{background:rgba(255,255,255,.06)}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(46px,7vw,80px);letter-spacing:-.035em;line-height:1}
-.role{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;font-weight:600;font-size:clamp(20px,2.3vw,26px);margin:14px 0 10px}
-.tag{color:var(--pink);font-weight:600;margin:0 0 16px}
-.facts{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px;padding:0;list-style:none}
-.facts li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.map{background:linear-gradient(180deg,#0f3a4d,#0b3040);border:1px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.06)}
-.map svg{width:100%;height:auto;display:block}
-.map figcaption{font-size:13px;color:var(--soft);padding:6px 6px 0}
-.pkt{animation:flow 4.2s linear infinite}
-.pkt:nth-of-type(2){animation-delay:-1.4s}.pkt:nth-of-type(3){animation-delay:-2.8s}
-@keyframes flow{from{transform:translateX(0)}to{transform:translateX(560px)}}
-@media(prefers-reduced-motion:reduce){.pkt{animation:none}html{scroll-behavior:auto}.card,.btn{transition:none}}
-/* metrics */
-.alt{background:var(--panel);border-block:1px solid var(--line)}
-.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:8px 0 34px;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:22px 8px;box-shadow:var(--d3);background:linear-gradient(180deg,light-dark(#ffffff,#0f3a4d),var(--bg))}
-.metric{padding:6px 22px;border-left:1px solid var(--line)}.metric:first-child{border-left:0}.metric b{color:var(--ink)}.metric b::after{content:"";display:block;width:28px;height:3px;background:var(--pink);border-radius:2px;margin:12px 0 8px}
-.metric b{display:block;font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:clamp(36px,4.6vw,56px);line-height:1}
-.metric span{font-size:14px;color:var(--soft)}
-.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
-.check{list-style:none;padding:0;margin:0}
-.check li{padding:7px 0 7px 30px;position:relative;border-bottom:1px solid var(--line)}
-.check li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:7px;border-left:2px solid var(--pink);border-bottom:2px solid var(--pink);transform:rotate(-45deg)}
-/* skills */
-.bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;margin-bottom:30px}
-.bar p{display:flex;justify-content:space-between;gap:12px;margin:0 0 6px;font-weight:600}
-.bar p span{font-weight:400;color:var(--soft);font-size:14px;white-space:nowrap}
-.track{height:12px;background:var(--line);border-radius:99px;overflow:hidden;box-shadow:inset 0 2px 3px rgba(6,34,46,.25)}
-.track i{display:block;height:100%;background:linear-gradient(180deg,#6cc0ff,#1468dc 60%,#0b4fb0);border-radius:99px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
-.cloud{display:flex;flex-wrap:wrap;gap:8px}
-.cloud span{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:14px}
-/* timeline */
-.tl{list-style:none;margin:0;padding:0;position:relative}
-.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
-.tl li{position:relative;padding:0 0 34px 48px}
-.tl li::before{content:"";position:absolute;left:2px;top:6px;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#bfe2ff,#1468dc 60%,#0b4fb0);border:3px solid var(--bg);box-shadow:0 0 0 2px #1468dc,0 4px 8px rgba(6,34,46,.35)}
-.when{font-size:14px;font-weight:600;color:var(--pink)}
-.tl h3{margin:2px 0}
-.org{color:var(--soft);font-size:15px;margin:0 0 6px}
-.tl p.d{margin:0;max-width:78ch}
-/* projects */
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--d3);background:linear-gradient(180deg,light-dark(#ffffff,#103b4e),var(--panel));transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 2px 4px rgba(6,34,46,.08),0 14px 24px -10px rgba(6,34,46,.22),0 40px 60px -28px rgba(6,34,46,.5)}
-.alt .card{background:var(--bg)}
-.card .who{font-size:14px;color:var(--soft);margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips span{font-size:12.5px;padding:3px 9px;border-radius:99px;background:var(--panel);border:1px solid var(--line)}
-details summary{cursor:pointer;font-weight:600;color:var(--pink);min-height:44px;display:flex;align-items:center}
-details h4{margin:10px 0 2px;font-size:14px;font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
-details p{margin:0;font-size:15px}
-/* credentials */
-.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-bottom:28px}
-.cred{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--d3);background:linear-gradient(180deg,light-dark(#ffffff,#0f3a4d),var(--bg))}
-.cred small{color:var(--soft);display:block;margin-top:4px}
-/* contact */
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
-.ways{list-style:none;padding:0;margin:0}
-.ways li{padding:12px 0;border-bottom:1px solid var(--line)}
-.ways b{display:block;font-size:13px;color:var(--soft);font-weight:600}
-form{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--d3)}
-label{font-weight:600;font-size:14px;display:grid;gap:6px}
-input,textarea{font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
-textarea{min-height:130px;resize:vertical}
-#note{font-size:14px;color:var(--soft);margin:0;min-height:1.4em}
-footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:900px){.hero,.two,.contact{grid-template-columns:minmax(0,1fr)}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.bars{grid-template-columns:minmax(0,1fr)}.metric:nth-child(3){border-left:0}}
-@media(max-width:600px){.links{display:none}.metrics{gap:18px 0}.metric:nth-child(3){border-left:0}}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MADHAVAN V | Senior Telecom Expert | Packet Core | IN Charging | OSS/BSS Service Assurance | Telecom Security</title>
+<meta name="description" content="Madhavan V — Senior Telecom Expert with 18+ years across Packet Core, Ericsson IN Charging, OSS/BSS Service Assurance and Telecom Security for operators across Europe, Africa and Asia.">
+<meta name="author" content="Madhavan V">
+<meta name="keywords" content="Madhavan V, Senior Telecom Expert, Packet Core, 5G Core, EPC, IN Charging, Ericsson Charging System, OSS/BSS, Service Assurance, Anritsu MasterClaw, Telecom Security, MBSS, Telecom Consultant Netherlands, Telecom Europe">
+<link rel="canonical" href="https://madhavan-vkm.github.io/">
+<meta name="theme-color" content="#0b1f3a">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Madhavan V — Senior Telecom Expert">
+<meta property="og:title" content="MADHAVAN V | Senior Telecom Expert | Packet Core | IN Charging | OSS/BSS Service Assurance | Telecom Security">
+<meta property="og:description" content="Madhavan V — Senior Telecom Expert with 18+ years across Packet Core, Ericsson IN Charging, OSS/BSS Service Assurance and Telecom Security for operators across Europe, Africa and Asia.">
+<meta property="og:url" content="https://madhavan-vkm.github.io/">
+<meta property="og:image" content="https://madhavan-vkm.github.io/images/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MADHAVAN V | Senior Telecom Expert | Packet Core | IN Charging | OSS/BSS Service Assurance | Telecom Security">
+<meta name="twitter:description" content="Madhavan V — Senior Telecom Expert with 18+ years across Packet Core, Ericsson IN Charging, OSS/BSS Service Assurance and Telecom Security for operators across Europe, Africa and Asia.">
+<meta name="twitter:image" content="https://madhavan-vkm.github.io/images/og-image.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/madhavan-v.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js')})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Madhavan V","url":"https://madhavan-vkm.github.io","image":"https://madhavan-vkm.github.io/images/madhavan-v.jpg","jobTitle":"Senior Telecom Expert","description":"Madhavan V — Senior Telecom Expert with 18+ years across Packet Core, Ericsson IN Charging, OSS/BSS Service Assurance and Telecom Security for operators across Europe, Africa and Asia.","email":"mailto:madhavan.official@outlook.com","worksFor":{"@type":"Organization","name":"Capgemini Engineering"},"address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/madhavanvijayakumar/","https://github.com/madhavan-vkm"],"knowsAbout":["Packet Core","5G Core","EPC","IN Charging","Ericsson Charging System","OSS/BSS Service Assurance","Anritsu MasterClaw","Telecom Security","MBSS","Diameter","SS7"]}</script>
 </head>
 <body>
-<header><nav aria-label="Main">
-  <a class="logo" href="#home"><i>MV</i><span>Madhavan V</span></a>
-  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></div>
-  <a class="btn hot" href="#contact">Get in touch</a>
-</nav></header>
-
-<main>
-<section class="band heroband" id="home"><div class="wrap hero">
-  <div>
-    <h1>Madhavan V</h1>
-    <p class="role">Senior Core Network Expert</p>
-    <p class="tag">Packet Core · PCRF/PCEF · Diameter · Ericsson Charging · OSS/BSS · Telecom Security · 18+ years</p>
-    <p class="lead" style="margin:0">I design, integrate and run the parts of a mobile network that carry, charge and protect every data session – from GGSN and PCRF to Ericsson SDP/AIR/OCC and probe-based service assurance – and today lead a 12-engineer team serving Tier-1 European operators.</p>
-    <ul class="facts"><li>Chennai, India</li><li>English · Tamil · Hindi · Malayalam</li><li>Open to relocation – Netherlands / EU</li><li>Notice period 45 days</li></ul>
-    <div class="cta"><a class="btn hot" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a></div>
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="bg-art" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="currentColor"><line x1="80" y1="90" x2="260" y2="60" stroke-width="1"/><line x1="260" y1="60" x2="430" y2="150" stroke-width="1"/><line x1="430" y1="150" x2="610" y2="80" stroke-width="1"/><line x1="610" y1="80" x2="800" y2="140" stroke-width="1"/><line x1="800" y1="140" x2="980" y2="70" stroke-width="1"/><line x1="980" y1="70" x2="1160" y2="130" stroke-width="1"/><line x1="1160" y1="130" x2="1360" y2="80" stroke-width="1"/><line x1="80" y1="90" x2="170" y2="250" stroke-width="1"/><line x1="260" y1="60" x2="170" y2="250" stroke-width="1"/><line x1="430" y1="150" x2="380" y2="300" stroke-width="1"/><line x1="170" y1="250" x2="380" y2="300" stroke-width="1"/><line x1="380" y1="300" x2="560" y2="240" stroke-width="1"/><line x1="430" y1="150" x2="560" y2="240" stroke-width="1"/><line x1="610" y1="80" x2="560" y2="240" stroke-width="1"/><line x1="560" y1="240" x2="740" y2="330" stroke-width="1"/><line x1="800" y1="140" x2="740" y2="330" stroke-width="1"/><line x1="740" y1="330" x2="930" y2="260" stroke-width="1"/><line x1="980" y1="70" x2="930" y2="260" stroke-width="1"/><line x1="930" y1="260" x2="1110" y2="320" stroke-width="1"/><line x1="1160" y1="130" x2="1110" y2="320" stroke-width="1"/><line x1="1110" y1="320" x2="1300" y2="260" stroke-width="1"/><line x1="1360" y1="80" x2="1300" y2="260" stroke-width="1"/><line x1="560" y1="240" x2="520" y2="470" stroke-width="1"/><line x1="520" y1="470" x2="700" y2="520" stroke-width="1"/><line x1="740" y1="330" x2="700" y2="520" stroke-width="1"/><line x1="700" y1="520" x2="880" y2="450" stroke-width="1"/><line x1="930" y1="260" x2="880" y2="450" stroke-width="1"/><line x1="880" y1="450" x2="1040" y2="560" stroke-width="1"/><line x1="1110" y1="320" x2="1040" y2="560" stroke-width="1"/><line x1="700" y1="520" x2="640" y2="700" stroke-width="1"/><line x1="640" y1="700" x2="820" y2="760" stroke-width="1"/><line x1="880" y1="450" x2="820" y2="760" stroke-width="1"/><line x1="820" y1="760" x2="1000" y2="720" stroke-width="1"/><line x1="1040" y1="560" x2="1000" y2="720" stroke-width="1"/><circle cx="80" cy="90" r="7" stroke-width="1.2"/><circle cx="80" cy="90" r="2" fill="currentColor" stroke="none"/><circle cx="260" cy="60" r="4.5" stroke-width="1.2"/><circle cx="430" cy="150" r="4.5" stroke-width="1.2"/><circle cx="610" cy="80" r="7" stroke-width="1.2"/><circle cx="610" cy="80" r="2" fill="currentColor" stroke="none"/><circle cx="800" cy="140" r="4.5" stroke-width="1.2"/><circle cx="980" cy="70" r="4.5" stroke-width="1.2"/><circle cx="1160" cy="130" r="7" stroke-width="1.2"/><circle cx="1160" cy="130" r="2" fill="currentColor" stroke="none"/><circle cx="1360" cy="80" r="4.5" stroke-width="1.2"/><circle cx="170" cy="250" r="4.5" stroke-width="1.2"/><circle cx="380" cy="300" r="7" stroke-width="1.2"/><circle cx="380" cy="300" r="2" fill="currentColor" stroke="none"/><circle cx="560" cy="240" r="4.5" stroke-width="1.2"/><circle cx="740" cy="330" r="4.5" stroke-width="1.2"/><circle cx="930" cy="260" r="7" stroke-width="1.2"/><circle cx="930" cy="260" r="2" fill="currentColor" stroke="none"/><circle cx="1110" cy="320" r="4.5" stroke-width="1.2"/><circle cx="1300" cy="260" r="4.5" stroke-width="1.2"/><circle cx="520" cy="470" r="7" stroke-width="1.2"/><circle cx="520" cy="470" r="2" fill="currentColor" stroke="none"/><circle cx="700" cy="520" r="4.5" stroke-width="1.2"/><circle cx="880" cy="450" r="4.5" stroke-width="1.2"/><circle cx="1040" cy="560" r="7" stroke-width="1.2"/><circle cx="1040" cy="560" r="2" fill="currentColor" stroke="none"/><circle cx="640" cy="700" r="4.5" stroke-width="1.2"/><circle cx="820" cy="760" r="4.5" stroke-width="1.2"/><circle cx="1000" cy="720" r="7" stroke-width="1.2"/><circle cx="1000" cy="720" r="2" fill="currentColor" stroke="none"/></g><g fill="none" stroke="currentColor" stroke-width="1"><path d="M -20 640 C 300 560, 520 880, 860 800 S 1300 640, 1480 700"/><path d="M -20 650 C 300 570, 520 890, 860 810 S 1300 650, 1480 710"/><path d="M -20 660 C 300 580, 520 900, 860 820 S 1300 660, 1480 720"/><path d="M -20 670 C 300 590, 520 910, 860 830 S 1300 670, 1480 730"/><path d="M -20 680 C 300 600, 520 920, 860 840 S 1300 680, 1480 740"/></g><g fill="none" stroke="currentColor" stroke-width="1.3"><line x1="81.2" y1="900" x2="137.616" y2="470"/><line x1="218.8" y1="900" x2="162.384" y2="470"/><line x1="81.2" y1="900" x2="218.8" y2="900"/><line x1="81.2" y1="900" x2="212.53155555555554" y2="852.2222222222222"/><line x1="218.8" y1="900" x2="87.46844444444446" y2="852.2222222222222"/><line x1="87.46844444444446" y1="852.2222222222222" x2="212.53155555555554" y2="852.2222222222222"/><line x1="87.46844444444446" y1="852.2222222222222" x2="206.26311111111113" y2="804.4444444444445"/><line x1="212.53155555555554" y1="852.2222222222222" x2="93.73688888888888" y2="804.4444444444445"/><line x1="93.73688888888888" y1="804.4444444444445" x2="206.26311111111113" y2="804.4444444444445"/><line x1="93.73688888888888" y1="804.4444444444445" x2="199.99466666666666" y2="756.6666666666667"/><line x1="206.26311111111113" y1="804.4444444444445" x2="100.00533333333334" y2="756.6666666666667"/><line x1="100.00533333333334" y1="756.6666666666667" x2="199.99466666666666" y2="756.6666666666667"/><line x1="100.00533333333334" y1="756.6666666666667" x2="193.72622222222222" y2="708.8888888888889"/><line x1="199.99466666666666" y1="756.6666666666667" x2="106.27377777777778" y2="708.8888888888889"/><line x1="106.27377777777778" y1="708.8888888888889" x2="193.72622222222222" y2="708.8888888888889"/><line x1="106.27377777777778" y1="708.8888888888889" x2="187.45777777777778" y2="661.1111111111111"/><line x1="193.72622222222222" y1="708.8888888888889" x2="112.54222222222222" y2="661.1111111111111"/><line x1="112.54222222222222" y1="661.1111111111111" x2="187.45777777777778" y2="661.1111111111111"/><line x1="112.54222222222222" y1="661.1111111111111" x2="181.18933333333334" y2="613.3333333333334"/><line x1="187.45777777777778" y1="661.1111111111111" x2="118.81066666666666" y2="613.3333333333334"/><line x1="118.81066666666666" y1="613.3333333333334" x2="181.18933333333334" y2="613.3333333333334"/><line x1="118.81066666666666" y1="613.3333333333334" x2="174.9208888888889" y2="565.5555555555555"/><line x1="181.18933333333334" y1="613.3333333333334" x2="125.0791111111111" y2="565.5555555555555"/><line x1="125.0791111111111" y1="565.5555555555555" x2="174.9208888888889" y2="565.5555555555555"/><line x1="125.0791111111111" y1="565.5555555555555" x2="168.65244444444446" y2="517.7777777777778"/><line x1="174.9208888888889" y1="565.5555555555555" x2="131.34755555555554" y2="517.7777777777778"/><line x1="131.34755555555554" y1="517.7777777777778" x2="168.65244444444446" y2="517.7777777777778"/><line x1="131.34755555555554" y1="517.7777777777778" x2="162.38400000000001" y2="470"/><line x1="168.65244444444446" y1="517.7777777777778" x2="137.61599999999999" y2="470"/><line x1="150" y1="470" x2="150" y2="430"/><rect x="121.61600000000001" y="474" width="9" height="42" rx="2"/><rect x="169.384" y="474" width="9" height="42" rx="2"/><rect x="145.5" y="468" width="9" height="36" rx="2"/><ellipse cx="188.384" cy="550" rx="8" ry="16"/><path d="M 171 409 A 30 30 0 0 1 171 451"/><path d="M 129 409 A 30 30 0 0 0 129 451"/><path d="M 188.5 391.5 A 55 55 0 0 1 188.5 468.5"/><path d="M 111.5 391.5 A 55 55 0 0 0 111.5 468.5"/><path d="M 206 374 A 80 80 0 0 1 206 486"/><path d="M 94 374 A 80 80 0 0 0 94 486"/><path d="M 223.5 356.5 A 105 105 0 0 1 223.5 503.5"/><path d="M 76.5 356.5 A 105 105 0 0 0 76.5 503.5"/></g><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1210" y="430" width="170" height="430" rx="3"/><rect x="1216" y="436" width="158" height="418"/><rect x="1222" y="444" width="146" height="25"/><circle cx="1232" cy="456.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="456.5" r="2"/><line x1="1310" y1="448" x2="1310" y2="465"/><line x1="1320" y1="448" x2="1320" y2="465"/><line x1="1330" y1="448" x2="1330" y2="465"/><line x1="1340" y1="448" x2="1340" y2="465"/><line x1="1350" y1="448" x2="1350" y2="465"/><rect x="1222" y="473" width="146" height="25"/><circle cx="1232" cy="485.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="485.5" r="2"/><line x1="1310" y1="477" x2="1310" y2="494"/><line x1="1320" y1="477" x2="1320" y2="494"/><line x1="1330" y1="477" x2="1330" y2="494"/><line x1="1340" y1="477" x2="1340" y2="494"/><line x1="1350" y1="477" x2="1350" y2="494"/><rect x="1222" y="502" width="146" height="25"/><circle cx="1232" cy="514.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="514.5" r="2"/><line x1="1310" y1="506" x2="1310" y2="523"/><line x1="1320" y1="506" x2="1320" y2="523"/><line x1="1330" y1="506" x2="1330" y2="523"/><line x1="1340" y1="506" x2="1340" y2="523"/><line x1="1350" y1="506" x2="1350" y2="523"/><rect x="1222" y="531" width="146" height="25"/><circle cx="1232" cy="543.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="543.5" r="2"/><line x1="1310" y1="535" x2="1310" y2="552"/><line x1="1320" y1="535" x2="1320" y2="552"/><line x1="1330" y1="535" x2="1330" y2="552"/><line x1="1340" y1="535" x2="1340" y2="552"/><line x1="1350" y1="535" x2="1350" y2="552"/><rect x="1222" y="560" width="146" height="25"/><circle cx="1232" cy="572.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="572.5" r="2"/><line x1="1310" y1="564" x2="1310" y2="581"/><line x1="1320" y1="564" x2="1320" y2="581"/><line x1="1330" y1="564" x2="1330" y2="581"/><line x1="1340" y1="564" x2="1340" y2="581"/><line x1="1350" y1="564" x2="1350" y2="581"/><rect x="1222" y="589" width="146" height="25"/><circle cx="1232" cy="601.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="601.5" r="2"/><line x1="1310" y1="593" x2="1310" y2="610"/><line x1="1320" y1="593" x2="1320" y2="610"/><line x1="1330" y1="593" x2="1330" y2="610"/><line x1="1340" y1="593" x2="1340" y2="610"/><line x1="1350" y1="593" x2="1350" y2="610"/><rect x="1222" y="618" width="146" height="25"/><circle cx="1232" cy="630.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="630.5" r="2"/><line x1="1310" y1="622" x2="1310" y2="639"/><line x1="1320" y1="622" x2="1320" y2="639"/><line x1="1330" y1="622" x2="1330" y2="639"/><line x1="1340" y1="622" x2="1340" y2="639"/><line x1="1350" y1="622" x2="1350" y2="639"/><rect x="1222" y="647" width="146" height="25"/><circle cx="1232" cy="659.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="659.5" r="2"/><line x1="1310" y1="651" x2="1310" y2="668"/><line x1="1320" y1="651" x2="1320" y2="668"/><line x1="1330" y1="651" x2="1330" y2="668"/><line x1="1340" y1="651" x2="1340" y2="668"/><line x1="1350" y1="651" x2="1350" y2="668"/><rect x="1222" y="676" width="146" height="25"/><circle cx="1232" cy="688.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="688.5" r="2"/><line x1="1310" y1="680" x2="1310" y2="697"/><line x1="1320" y1="680" x2="1320" y2="697"/><line x1="1330" y1="680" x2="1330" y2="697"/><line x1="1340" y1="680" x2="1340" y2="697"/><line x1="1350" y1="680" x2="1350" y2="697"/><rect x="1222" y="705" width="146" height="25"/><circle cx="1232" cy="717.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="717.5" r="2"/><line x1="1310" y1="709" x2="1310" y2="726"/><line x1="1320" y1="709" x2="1320" y2="726"/><line x1="1330" y1="709" x2="1330" y2="726"/><line x1="1340" y1="709" x2="1340" y2="726"/><line x1="1350" y1="709" x2="1350" y2="726"/><rect x="1222" y="734" width="146" height="25"/><circle cx="1232" cy="746.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="746.5" r="2"/><line x1="1310" y1="738" x2="1310" y2="755"/><line x1="1320" y1="738" x2="1320" y2="755"/><line x1="1330" y1="738" x2="1330" y2="755"/><line x1="1340" y1="738" x2="1340" y2="755"/><line x1="1350" y1="738" x2="1350" y2="755"/><rect x="1222" y="763" width="146" height="25"/><circle cx="1232" cy="775.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="775.5" r="2"/><line x1="1310" y1="767" x2="1310" y2="784"/><line x1="1320" y1="767" x2="1320" y2="784"/><line x1="1330" y1="767" x2="1330" y2="784"/><line x1="1340" y1="767" x2="1340" y2="784"/><line x1="1350" y1="767" x2="1350" y2="784"/><rect x="1222" y="792" width="146" height="25"/><circle cx="1232" cy="804.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="804.5" r="2"/><line x1="1310" y1="796" x2="1310" y2="813"/><line x1="1320" y1="796" x2="1320" y2="813"/><line x1="1330" y1="796" x2="1330" y2="813"/><line x1="1340" y1="796" x2="1340" y2="813"/><line x1="1350" y1="796" x2="1350" y2="813"/><rect x="1222" y="821" width="146" height="25"/><circle cx="1232" cy="833.5" r="2" fill="currentColor" stroke="none"/><circle cx="1240" cy="833.5" r="2"/><line x1="1310" y1="825" x2="1310" y2="842"/><line x1="1320" y1="825" x2="1320" y2="842"/><line x1="1330" y1="825" x2="1330" y2="842"/><line x1="1340" y1="825" x2="1340" y2="842"/><line x1="1350" y1="825" x2="1350" y2="842"/></g><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="560" y="840" width="200" height="44" rx="4"/><rect x="574" y="854" width="9" height="8"/><rect x="574" y="866" width="9" height="8"/><rect x="587" y="854" width="9" height="8"/><rect x="587" y="866" width="9" height="8"/><rect x="600" y="854" width="9" height="8"/><rect x="600" y="866" width="9" height="8"/><rect x="613" y="854" width="9" height="8"/><rect x="613" y="866" width="9" height="8"/><rect x="626" y="854" width="9" height="8"/><rect x="626" y="866" width="9" height="8"/><rect x="639" y="854" width="9" height="8"/><rect x="639" y="866" width="9" height="8"/><rect x="652" y="854" width="9" height="8"/><rect x="652" y="866" width="9" height="8"/><rect x="665" y="854" width="9" height="8"/><rect x="665" y="866" width="9" height="8"/><rect x="678" y="854" width="9" height="8"/><rect x="678" y="866" width="9" height="8"/><rect x="691" y="854" width="9" height="8"/><rect x="691" y="866" width="9" height="8"/><rect x="704" y="854" width="9" height="8"/><rect x="704" y="866" width="9" height="8"/><rect x="717" y="854" width="9" height="8"/><rect x="717" y="866" width="9" height="8"/><line x1="600" y1="840" x2="600" y2="780"/><line x1="720" y1="840" x2="720" y2="780"/><path d="M 600 884 C 600 950, 420 910, 360 980"/><path d="M 660 884 C 660 960, 820 930, 890 1000"/></g><g fill="none" stroke="currentColor" stroke-width="1.2" font-family="Arial, sans-serif" font-size="15"><line x1="740" y1="635" x2="1240" y2="635" stroke-dasharray="5 5"/><rect x="760" y="560" width="90" height="44" rx="3"/><text x="805" y="587" text-anchor="middle" fill="currentColor" stroke="none">AMF</text><rect x="890" y="560" width="90" height="44" rx="3"/><text x="935" y="587" text-anchor="middle" fill="currentColor" stroke="none">SMF</text><rect x="1020" y="560" width="90" height="44" rx="3"/><text x="1065" y="587" text-anchor="middle" fill="currentColor" stroke="none">PCF</text><rect x="1150" y="560" width="90" height="44" rx="3"/><text x="1195" y="587" text-anchor="middle" fill="currentColor" stroke="none">UDM</text><rect x="825" y="670" width="90" height="44" rx="3"/><text x="870" y="697" text-anchor="middle" fill="currentColor" stroke="none">NRF</text><rect x="955" y="670" width="90" height="44" rx="3"/><text x="1000" y="697" text-anchor="middle" fill="currentColor" stroke="none">AUSF</text><rect x="1085" y="670" width="90" height="44" rx="3"/><text x="1130" y="697" text-anchor="middle" fill="currentColor" stroke="none">CHF</text><rect x="890" y="780" width="90" height="44" rx="3"/><text x="935" y="807" text-anchor="middle" fill="currentColor" stroke="none">UPF</text><rect x="1060" y="780" width="90" height="44" rx="3"/><text x="1105" y="807" text-anchor="middle" fill="currentColor" stroke="none">DN</text><line x1="805" y1="604" x2="805" y2="635"/><line x1="935" y1="604" x2="935" y2="635"/><line x1="1065" y1="604" x2="1065" y2="635"/><line x1="1195" y1="604" x2="1195" y2="635"/><line x1="870" y1="635" x2="870" y2="670"/><line x1="1000" y1="635" x2="1000" y2="670"/><line x1="1130" y1="635" x2="1130" y2="670"/><line x1="935" y1="604" x2="935" y2="780" stroke-dasharray="2 4"/><line x1="980" y1="802" x2="1060" y2="802"/></g><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M 300 890 L 300 800 L 390 770 L 560 770 L 560 890 Z"/><rect x="320" y="810" width="26" height="70"/><rect x="358" y="810" width="26" height="70"/><rect x="396" y="810" width="26" height="70"/><rect x="434" y="810" width="26" height="70"/><rect x="472" y="810" width="26" height="70"/><rect x="510" y="810" width="26" height="70"/><line x1="270" y1="890" x2="600" y2="890"/></g></svg></div>
+<div class="page">
+<header class="site-header">
+  <div class="container bar">
+    <a href="/" class="brand" aria-label="Madhavan V — home"><svg class="logo-mark" width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+  <path d="M20 2.5 35.2 11.2v17.6L20 37.5 4.8 28.8V11.2Z" fill="#0e2a4d" stroke="#5b9bd5" stroke-width="1.6"/>
+  <g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 15.5 15.5 30M20 15.5 24.5 30M16.6 26h6.8M17.6 21.6h4.8"/>
+  </g>
+  <circle cx="20" cy="14" r="1.9" fill="#5b9bd5"/>
+  <g fill="none" stroke="#5b9bd5" stroke-width="1.5" stroke-linecap="round">
+    <path d="M15.4 10.2a6.4 6.4 0 0 0 0 7.6M24.6 10.2a6.4 6.4 0 0 1 0 7.6"/>
+    <path d="M12.3 7.6a10.5 10.5 0 0 0 0 12.8M27.7 7.6a10.5 10.5 0 0 1 0 12.8" opacity=".6"/>
+  </g>
+</svg><span class="brand-text"><strong>MADHAVAN V<i>.</i></strong><small>Senior Telecom Expert</small></span></a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a class="nav-link" href="/#about">About</a>
+      <a class="nav-link" href="/#expertise">Expertise</a>
+      <a class="nav-link" href="/#experience">Experience</a>
+      <a class="nav-link" href="/#projects">Projects</a>
+      <a class="nav-link" href="/#architecture">Network</a>
+      <a class="nav-link" href="/blog/">Insights</a>
+      <a class="nav-cta" href="/#contact">Get in Touch</a>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+        <svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+      </button>
+    </nav>
+    <button type="button" class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
   </div>
-  <figure class="map" style="margin:0">
-    <svg viewBox="0 0 640 400" role="img" aria-labelledby="mapt">
-      <title id="mapt">Mobile data path from radio access through packet core, policy and charging to OSS service assurance, serving European operators</title>
-      <defs><linearGradient id="gN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7e2ee"/></linearGradient><linearGradient id="gA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aaeff"/><stop offset=".6" stop-color="#1468dc"/><stop offset="1" stop-color="#0b4fb0"/></linearGradient><linearGradient id="gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd3ff"/><stop offset="1" stop-color="#1468dc"/></linearGradient><filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-opacity=".45"/></filter></defs>
-      <!-- signal path -->
-      <line x1="40" y1="170" x2="600" y2="170" stroke="var(--line)" stroke-width="10" stroke-linecap="round"/>
-      <line x1="40" y1="170" x2="600" y2="170" stroke="#5cb8ff" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
-      <circle class="pkt" cx="40" cy="170" r="6" fill="url(#gP)" stroke="#d7ecff" stroke-width="1.5"/><circle class="pkt" cx="40" cy="170" r="6" fill="url(#gP)" stroke="#d7ecff" stroke-width="1.5"/><circle class="pkt" cx="40" cy="170" r="6" fill="url(#gP)" stroke="#d7ecff" stroke-width="1.5"/>
-      <!-- nodes -->
-      <g font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" filter="url(#sh)">
-        <g transform="translate(70 170)"><rect x="-52" y="-28" width="104" height="68" rx="14" fill="#7fa6b6"/><rect x="-52" y="-34" width="104" height="68" rx="14" fill="url(#gN)" stroke="rgba(255,255,255,.6)" stroke-width="1"/><text y="-4" fill="#06222e" font-size="15" font-weight="700">RAN</text><text y="16" fill="#06222e" font-size="11.5">2G · 3G · 4G · 5G</text></g>
-        <g transform="translate(205 170)"><rect x="-52" y="-28" width="104" height="68" rx="14" fill="#7fa6b6"/><rect x="-52" y="-34" width="104" height="68" rx="14" fill="url(#gN)" stroke="rgba(255,255,255,.6)" stroke-width="1"/><text y="-4" fill="#06222e" font-size="15" font-weight="700">SGSN / MME</text><text y="16" fill="#06222e" font-size="11.5">Mobility</text></g>
-        <g transform="translate(340 170)"><rect x="-52" y="-28" width="104" height="68" rx="14" fill="#0a3a8a"/><rect x="-52" y="-34" width="104" height="68" rx="14" fill="url(#gA)" stroke="rgba(255,255,255,.6)" stroke-width="1"/><text y="-4" fill="#fff" font-size="15" font-weight="700">GGSN / PGW</text><text y="16" fill="#fff" font-size="11.5">Packet core</text></g>
-        <g transform="translate(475 170)"><rect x="-52" y="-28" width="104" height="68" rx="14" fill="#7fa6b6"/><rect x="-52" y="-34" width="104" height="68" rx="14" fill="url(#gN)" stroke="rgba(255,255,255,.6)" stroke-width="1"/><text y="-4" fill="#06222e" font-size="15" font-weight="700">PCRF · OCS</text><text y="16" fill="#06222e" font-size="11.5">SDP · AIR · OCC</text></g>
-        <g transform="translate(590 170)"><rect x="-44" y="-28" width="88" height="68" rx="14" fill="#7fa6b6"/><rect x="-44" y="-34" width="88" height="68" rx="14" fill="url(#gN)" stroke="rgba(255,255,255,.6)" stroke-width="1"/><text y="-4" fill="#06222e" font-size="15" font-weight="700">Internet</text><text y="16" fill="#06222e" font-size="11.5">GRX · ISP</text></g>
-      </g>
-      <!-- interface labels -->
-      <g font-family="Inter, sans-serif" font-size="12" fill="var(--soft)" text-anchor="middle">
-        <text x="408" y="124">Gx / Gy · Diameter</text><text x="272" y="124">GTP</text>
-      </g>
-      <!-- OSS probe layer -->
-      <rect x="40" y="250" width="560" height="54" rx="14" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 5"/>
-      <g stroke="var(--pink)" stroke-width="1.5" stroke-dasharray="3 4"><line x1="205" y1="204" x2="205" y2="250"/><line x1="340" y1="204" x2="340" y2="250"/><line x1="475" y1="204" x2="475" y2="250"/></g>
-      <text x="320" y="283" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700" fill="var(--ink)">OSS service assurance · Anritsu MasterClaw probes · MBSS-hardened</text>
-      <!-- operators -->
-      <g font-family="Inter, sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">
-        <g transform="translate(110 350)"><rect x="-58" y="-16" width="116" height="32" rx="16" fill="var(--bg)" stroke="var(--line)"/><text y="5" fill="var(--ink)">Odido · NL</text></g>
-        <g transform="translate(250 350)"><rect x="-70" y="-16" width="140" height="32" rx="16" fill="var(--bg)" stroke="var(--line)"/><text y="5" fill="var(--ink)">Orange · FR RO PL</text></g>
-        <g transform="translate(400 350)"><rect x="-70" y="-16" width="140" height="32" rx="16" fill="var(--bg)" stroke="var(--line)"/><text y="5" fill="var(--ink)">Vodafone · Greece</text></g>
-        <g transform="translate(540 350)"><rect x="-58" y="-16" width="116" height="32" rx="16" fill="var(--bg)" stroke="var(--line)"/><text y="5" fill="var(--ink)">Lycamobile</text></g>
-      </g>
-      <text x="40" y="44" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="var(--soft)">The network path I work on, end to end</text>
-    </svg>
-    <figcaption>From radio to revenue: the systems I have planned, integrated, charged, monitored and secured.</figcaption>
-  </figure>
-</div></section>
+</header>
+<main id="main">
 
-<section class="band alt" id="about"><div class="wrap">
-  <h2>About</h2>
-  <p class="lead">Senior Core Network Expert with 18+ years across packet core, online charging, OSS/BSS service assurance and telecom security at Capgemini Engineering, Ericsson, Plintron and Nokia Siemens Networks. I combine deep hands-on expertise with delivery leadership – HLD/LLD, MOPs, RFP responses, SLA governance and GDPR-aligned operations for EU customers.</p>
-  <div class="metrics">
-    <div class="metric"><b>18+</b><span>years in mobile core networks</span></div>
-    <div class="metric"><b>12</b><span>engineers led in my current team</span></div>
-    <div class="metric"><b>5</b><span>European operator networks supported today</span></div>
-    <div class="metric"><b>20%</b><span>less manual effort through AI and automation</span></div>
+<section class="hero" aria-labelledby="hero-name">
+  <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="currentColor"><line x1="80" y1="90" x2="260" y2="60" stroke-width="1.2"/><line x1="260" y1="60" x2="430" y2="150" stroke-width="1.2"/><line x1="430" y1="150" x2="610" y2="80" stroke-width="1.2"/><line x1="610" y1="80" x2="800" y2="140" stroke-width="1.2"/><line x1="800" y1="140" x2="980" y2="70" stroke-width="1.2"/><line x1="980" y1="70" x2="1160" y2="130" stroke-width="1.2"/><line x1="1160" y1="130" x2="1360" y2="80" stroke-width="1.2"/><line x1="80" y1="90" x2="170" y2="250" stroke-width="1.2"/><line x1="260" y1="60" x2="170" y2="250" stroke-width="1.2"/><line x1="430" y1="150" x2="380" y2="300" stroke-width="1.2"/><line x1="170" y1="250" x2="380" y2="300" stroke-width="1.2"/><line x1="380" y1="300" x2="560" y2="240" stroke-width="1.2"/><line x1="430" y1="150" x2="560" y2="240" stroke-width="1.2"/><line x1="610" y1="80" x2="560" y2="240" stroke-width="1.2"/><line x1="560" y1="240" x2="740" y2="330" stroke-width="1.2"/><line x1="800" y1="140" x2="740" y2="330" stroke-width="1.2"/><line x1="740" y1="330" x2="930" y2="260" stroke-width="1.2"/><line x1="980" y1="70" x2="930" y2="260" stroke-width="1.2"/><line x1="930" y1="260" x2="1110" y2="320" stroke-width="1.2"/><line x1="1160" y1="130" x2="1110" y2="320" stroke-width="1.2"/><line x1="1110" y1="320" x2="1300" y2="260" stroke-width="1.2"/><line x1="1360" y1="80" x2="1300" y2="260" stroke-width="1.2"/><line x1="560" y1="240" x2="520" y2="470" stroke-width="1.2"/><line x1="520" y1="470" x2="700" y2="520" stroke-width="1.2"/><line x1="740" y1="330" x2="700" y2="520" stroke-width="1.2"/><line x1="700" y1="520" x2="880" y2="450" stroke-width="1.2"/><line x1="930" y1="260" x2="880" y2="450" stroke-width="1.2"/><line x1="880" y1="450" x2="1040" y2="560" stroke-width="1.2"/><line x1="1110" y1="320" x2="1040" y2="560" stroke-width="1.2"/><line x1="700" y1="520" x2="640" y2="700" stroke-width="1.2"/><line x1="640" y1="700" x2="820" y2="760" stroke-width="1.2"/><line x1="880" y1="450" x2="820" y2="760" stroke-width="1.2"/><line x1="820" y1="760" x2="1000" y2="720" stroke-width="1.2"/><line x1="1040" y1="560" x2="1000" y2="720" stroke-width="1.2"/><circle cx="80" cy="90" r="7" stroke-width="1.2"/><circle cx="80" cy="90" r="2" fill="currentColor" stroke="none"/><circle cx="260" cy="60" r="4.5" stroke-width="1.2"/><circle cx="430" cy="150" r="4.5" stroke-width="1.2"/><circle cx="610" cy="80" r="7" stroke-width="1.2"/><circle cx="610" cy="80" r="2" fill="currentColor" stroke="none"/><circle cx="800" cy="140" r="4.5" stroke-width="1.2"/><circle cx="980" cy="70" r="4.5" stroke-width="1.2"/><circle cx="1160" cy="130" r="7" stroke-width="1.2"/><circle cx="1160" cy="130" r="2" fill="currentColor" stroke="none"/><circle cx="1360" cy="80" r="4.5" stroke-width="1.2"/><circle cx="170" cy="250" r="4.5" stroke-width="1.2"/><circle cx="380" cy="300" r="7" stroke-width="1.2"/><circle cx="380" cy="300" r="2" fill="currentColor" stroke="none"/><circle cx="560" cy="240" r="4.5" stroke-width="1.2"/><circle cx="740" cy="330" r="4.5" stroke-width="1.2"/><circle cx="930" cy="260" r="7" stroke-width="1.2"/><circle cx="930" cy="260" r="2" fill="currentColor" stroke="none"/><circle cx="1110" cy="320" r="4.5" stroke-width="1.2"/><circle cx="1300" cy="260" r="4.5" stroke-width="1.2"/><circle cx="520" cy="470" r="7" stroke-width="1.2"/><circle cx="520" cy="470" r="2" fill="currentColor" stroke="none"/><circle cx="700" cy="520" r="4.5" stroke-width="1.2"/><circle cx="880" cy="450" r="4.5" stroke-width="1.2"/><circle cx="1040" cy="560" r="7" stroke-width="1.2"/><circle cx="1040" cy="560" r="2" fill="currentColor" stroke="none"/><circle cx="640" cy="700" r="4.5" stroke-width="1.2"/><circle cx="820" cy="760" r="4.5" stroke-width="1.2"/><circle cx="1000" cy="720" r="7" stroke-width="1.2"/><circle cx="1000" cy="720" r="2" fill="currentColor" stroke="none"/></g><g fill="none" stroke="currentColor" stroke-width="1.3"><line x1="736.8" y1="900" x2="805.024" y2="380"/><line x1="903.2" y1="900" x2="834.976" y2="380"/><line x1="736.8" y1="900" x2="903.2" y2="900"/><line x1="736.8" y1="900" x2="895.6195555555555" y2="842.2222222222222"/><line x1="903.2" y1="900" x2="744.3804444444445" y2="842.2222222222222"/><line x1="744.3804444444445" y1="842.2222222222222" x2="895.6195555555555" y2="842.2222222222222"/><line x1="744.3804444444445" y1="842.2222222222222" x2="888.0391111111111" y2="784.4444444444445"/><line x1="895.6195555555555" y1="842.2222222222222" x2="751.9608888888889" y2="784.4444444444445"/><line x1="751.9608888888889" y1="784.4444444444445" x2="888.0391111111111" y2="784.4444444444445"/><line x1="751.9608888888889" y1="784.4444444444445" x2="880.4586666666667" y2="726.6666666666667"/><line x1="888.0391111111111" y1="784.4444444444445" x2="759.5413333333333" y2="726.6666666666667"/><line x1="759.5413333333333" y1="726.6666666666667" x2="880.4586666666667" y2="726.6666666666667"/><line x1="759.5413333333333" y1="726.6666666666667" x2="872.8782222222222" y2="668.8888888888889"/><line x1="880.4586666666667" y1="726.6666666666667" x2="767.1217777777778" y2="668.8888888888889"/><line x1="767.1217777777778" y1="668.8888888888889" x2="872.8782222222222" y2="668.8888888888889"/><line x1="767.1217777777778" y1="668.8888888888889" x2="865.2977777777778" y2="611.1111111111111"/><line x1="872.8782222222222" y1="668.8888888888889" x2="774.7022222222222" y2="611.1111111111111"/><line x1="774.7022222222222" y1="611.1111111111111" x2="865.2977777777778" y2="611.1111111111111"/><line x1="774.7022222222222" y1="611.1111111111111" x2="857.7173333333334" y2="553.3333333333334"/><line x1="865.2977777777778" y1="611.1111111111111" x2="782.2826666666666" y2="553.3333333333334"/><line x1="782.2826666666666" y1="553.3333333333334" x2="857.7173333333334" y2="553.3333333333334"/><line x1="782.2826666666666" y1="553.3333333333334" x2="850.1368888888888" y2="495.55555555555554"/><line x1="857.7173333333334" y1="553.3333333333334" x2="789.8631111111112" y2="495.55555555555554"/><line x1="789.8631111111112" y1="495.55555555555554" x2="850.1368888888888" y2="495.55555555555554"/><line x1="789.8631111111112" y1="495.55555555555554" x2="842.5564444444444" y2="437.7777777777778"/><line x1="850.1368888888888" y1="495.55555555555554" x2="797.4435555555556" y2="437.7777777777778"/><line x1="797.4435555555556" y1="437.7777777777778" x2="842.5564444444444" y2="437.7777777777778"/><line x1="797.4435555555556" y1="437.7777777777778" x2="834.976" y2="380"/><line x1="842.5564444444444" y1="437.7777777777778" x2="805.024" y2="380"/><line x1="820" y1="380" x2="820" y2="340"/><rect x="789.024" y="384" width="9" height="42" rx="2"/><rect x="841.976" y="384" width="9" height="42" rx="2"/><rect x="815.5" y="378" width="9" height="36" rx="2"/><ellipse cx="860.976" cy="460" rx="8" ry="16"/><path d="M 841 319 A 30 30 0 0 1 841 361"/><path d="M 799 319 A 30 30 0 0 0 799 361"/><path d="M 858.5 301.5 A 55 55 0 0 1 858.5 378.5"/><path d="M 781.5 301.5 A 55 55 0 0 0 781.5 378.5"/><path d="M 876 284 A 80 80 0 0 1 876 396"/><path d="M 764 284 A 80 80 0 0 0 764 396"/><path d="M 893.5 266.5 A 105 105 0 0 1 893.5 413.5"/><path d="M 746.5 266.5 A 105 105 0 0 0 746.5 413.5"/></g><g fill="none" stroke="currentColor" stroke-width="1.2" font-family="Arial, sans-serif" font-size="15"><line x1="120" y1="685" x2="620" y2="685" stroke-dasharray="5 5"/><rect x="140" y="610" width="90" height="44" rx="3"/><text x="185" y="637" text-anchor="middle" fill="currentColor" stroke="none">AMF</text><rect x="270" y="610" width="90" height="44" rx="3"/><text x="315" y="637" text-anchor="middle" fill="currentColor" stroke="none">SMF</text><rect x="400" y="610" width="90" height="44" rx="3"/><text x="445" y="637" text-anchor="middle" fill="currentColor" stroke="none">PCF</text><rect x="530" y="610" width="90" height="44" rx="3"/><text x="575" y="637" text-anchor="middle" fill="currentColor" stroke="none">UDM</text><rect x="205" y="720" width="90" height="44" rx="3"/><text x="250" y="747" text-anchor="middle" fill="currentColor" stroke="none">NRF</text><rect x="335" y="720" width="90" height="44" rx="3"/><text x="380" y="747" text-anchor="middle" fill="currentColor" stroke="none">AUSF</text><rect x="465" y="720" width="90" height="44" rx="3"/><text x="510" y="747" text-anchor="middle" fill="currentColor" stroke="none">CHF</text><rect x="270" y="830" width="90" height="44" rx="3"/><text x="315" y="857" text-anchor="middle" fill="currentColor" stroke="none">UPF</text><rect x="440" y="830" width="90" height="44" rx="3"/><text x="485" y="857" text-anchor="middle" fill="currentColor" stroke="none">DN</text><line x1="185" y1="654" x2="185" y2="685"/><line x1="315" y1="654" x2="315" y2="685"/><line x1="445" y1="654" x2="445" y2="685"/><line x1="575" y1="654" x2="575" y2="685"/><line x1="250" y1="685" x2="250" y2="720"/><line x1="380" y1="685" x2="380" y2="720"/><line x1="510" y1="685" x2="510" y2="720"/><line x1="315" y1="654" x2="315" y2="830" stroke-dasharray="2 4"/><line x1="360" y1="852" x2="440" y2="852"/></g></svg></div>
+  <div class="hero-network" aria-hidden="true"><svg viewBox="0 0 1440 190" preserveAspectRatio="xMidYMax slice" focusable="false"><line x1="90" y1="120" x2="300" y2="70" class="hv-link" style="animation-delay:0s"/><line x1="300" y1="70" x2="510" y2="130" class="hv-link" style="animation-delay:-0.6s"/><line x1="510" y1="130" x2="720" y2="80" class="hv-link" style="animation-delay:-1.2s"/><line x1="720" y1="80" x2="930" y2="125" class="hv-link" style="animation-delay:-1.7999999999999998s"/><line x1="930" y1="125" x2="1140" y2="75" class="hv-link" style="animation-delay:-2.4s"/><line x1="1140" y1="75" x2="1350" y2="120" class="hv-link" style="animation-delay:-3s"/><g transform="translate(90 120)" class="hv-node"><circle r="31" class="hv-node-ring"/><circle r="31" class="hv-node-pulse"/><g class="hv-icon"><g transform="rotate(-35)"><rect x="-5" y="-7" width="10" height="14" rx="1.5"/><rect x="-20" y="-5" width="12" height="10"/><rect x="8" y="-5" width="12" height="10"/><path d="M-14 -5v10M14 -5v10M-20 0h12M8 0h12"/><path d="M0 7v5M-4 15q4-4 8 0"/></g></g><text y="48" text-anchor="middle" class="hv-label">Satellite</text></g><g transform="translate(300 70)" class="hv-node"><circle r="31" class="hv-node-ring"/><circle r="31" class="hv-node-pulse"/><g class="hv-icon"><g><path d="M0 -14 L-9 16 M0 -14 L9 16 M-6 5h12 M-7.5 10.5 L6 0 M7.5 10.5 L-6 0 M-3.5 -3h7"/><circle cx="0" cy="-16" r="2"/><path d="M-8 -20q-4 4 0 8M8 -20q4 4 0 8M-13 -24q-7 8 0 16M13 -24q7 8 0 16"/></g></g><text y="48" text-anchor="middle" class="hv-label">RAN</text></g><g transform="translate(510 130)" class="hv-node"><circle r="31" class="hv-node-ring"/><circle r="31" class="hv-node-pulse"/><g class="hv-icon"><g><path d="M-13 -6 A16 16 0 0 0 9 14 Z" transform="rotate(-20)"/><path d="M-2 4 L9 -7"/><circle cx="10" cy="-8" r="2"/><path d="M-3 9 L-7 17 M-1 9 L3 17 M-9 17h14"/><path d="M14 -13q4 4 0 8M18 -17q7 8 0 16"/></g></g><text y="48" text-anchor="middle" class="hv-label">Microwave</text></g><g transform="translate(720 80)" class="hv-node"><circle r="31" class="hv-node-ring"/><circle r="31" class="hv-node-pulse"/><g class="hv-icon"><g><rect x="-15" y="-2" width="30" height="12" rx="2.5"/><circle cx="-9" cy="4" r="1.3"/><circle cx="-4.5" cy="4" r="1.3"/><circle cx="0" cy="4" r="1.3"/><path d="M6 4h5"/><path d="M-10 -2 L-13 -14 M10 -2 L13 -14"/><path d="M-4 -9q4 -4 8 0M-8 -13q8 -7 16 0"/></g></g><text y="48" text-anchor="middle" class="hv-label">IP / MPLS</text></g><g transform="translate(930 125)" class="hv-node"><circle r="31" class="hv-node-ring"/><circle r="31" class="hv-node-pulse"/><g class="hv-icon"><g><rect x="-12" y="-16" width="24" height="32" rx="2"/><path d="M-12 -8h24M-12 0h24M-12 8h24"/><circle cx="-7" cy="-12" r="1.2"/><circle cx="-7" cy="-4" r="1.2"/><circle cx="-7" cy="4" r="1.2"/><circle cx="-7" cy="12" r="1.2"/><path d="M1 -12h7M1 -4h7M1 4h7M1 12h7"/></g></g><text y="48" text-anchor="middle" class="hv-label">Core</text></g><g transform="translate(1140 75)" class="hv-node"><circle r="31" class="hv-node-ring"/><circle r="31" class="hv-node-pulse"/><g class="hv-icon"><g><path d="M-13 8 a7 7 0 0 1 1 -14 a9 9 0 0 1 17 -2 a7 7 0 0 1 8 8 a6 6 0 0 1 -2 8 Z"/><path d="M-6 13v5M0 13v5M6 13v5M-9 18h18"/></g></g><text y="48" text-anchor="middle" class="hv-label">Cloud</text></g><g transform="translate(1350 120)" class="hv-node"><circle r="31" class="hv-node-ring"/><circle r="31" class="hv-node-pulse"/><g class="hv-icon"><g transform="rotate(-35)"><rect x="-5" y="-7" width="10" height="14" rx="1.5"/><rect x="-20" y="-5" width="12" height="10"/><rect x="8" y="-5" width="12" height="10"/><path d="M-14 -5v10M14 -5v10M-20 0h12M8 0h12"/><path d="M0 7v5M-4 15q4-4 8 0"/></g></g><text y="48" text-anchor="middle" class="hv-label">Satellite</text></g></svg></div>
+  <div class="container">
+    <div class="hero-text">
+      <h1 id="hero-name">MADHAVAN V</h1>
+      <p class="hero-role">Senior Telecom Expert</p>
+      <ul class="hero-title" aria-label="Areas of expertise"><li>Packet Core</li><li>IN Charging</li><li>OSS/BSS Service Assurance</li><li>Telecom Security</li></ul>
+      <p class="hero-tagline">Driving operational excellence, service assurance, network reliability and security across modern telecom networks.</p>
+      <div class="hero-meta">
+        <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg> Chennai, India</span>
+        <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V16M9 20v-7M14 20V9M19 20V4"/></svg> 18+ years in mobile core</span>
+        <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg> Open to roles in the Netherlands and Europe</span>
+      </div>
+      <div class="hero-actions">
+        <a href="/#experience" class="btn btn-primary">View career</a>
+        <a href="/#contact" class="btn btn-ghost">Get in touch</a>
+        <a href="https://www.linkedin.com/in/madhavanvijayakumar/" class="btn-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.4v.1M11.5 17v-6.5M11.5 13.2c0-1.8 1-2.8 2.4-2.8s2.1 1 2.1 2.8V17"/></svg></a>
+        <a href="https://github.com/madhavan-vkm" class="btn-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <figure class="hero-photo">
+        <div class="portrait"><img src="/images/madhavan-v.jpg" alt="Madhavan V, Senior Telecom Expert" width="1254" height="1254" fetchpriority="high"></div>
+      </figure>
+    </div>
   </div>
-  <div class="two">
-    <ul class="check">
-      <li>Lead Anritsu MasterClaw service assurance for Odido, Orange (FR, RO, PL) and Vodafone Greece</li>
-      <li>Drive MBSS security hardening, HMI security and RBAC for operator platforms</li>
-      <li>Integrated Ericsson SDP, AIR and OCC with zero-impact subscriber migrations</li>
-      <li>Deployed a new GGSN in Sydney and geo-redundancy in London for Lycamobile</li>
-      <li>Supported a greenfield packet core data centre for Plintron Americas</li>
-      <li>Capgemini XtraMile Award (Q2 2022) and Process Innovation Award (Q4 2022)</li>
+</section>
+
+<section class="metrics" aria-label="Career highlights">
+  <div class="container">
+    <div class="metric"><strong>18+</strong><span>Years in mobile core networks</span></div><div class="metric"><strong>12+</strong><span>Tier-1 operators &amp; MVNOs served</span></div><div class="metric"><strong>30%</strong><span>Reduction in security vulnerabilities</span></div><div class="metric"><strong>~20%</strong><span>Manual effort removed through automation</span></div>
+  </div>
+</section>
+
+<section class="stack" aria-label="Technology domains">
+  <div class="container">
+    <ul class="stack-list">
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 0 1 18 0"/><rect x="3" y="11" width="4" height="7" rx="1.5"/><rect x="17" y="11" width="4" height="7" rx="1.5"/><path d="M19 18c0 2-2 3-5 3"/></svg></span><span><strong>CS Core</strong><small>MSC / MSS · MGW · HLR</small></span></li>
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><circle cx="12" cy="10" r="2.2"/><path d="M7 7l3 2M17 7l-3 2M12 12.2v3.6"/></svg></span><span><strong>PS Core (2G–5G)</strong><small>SGSN / GGSN · SGW / PGW · DNS · PCRF · OCS · AMF / SMF / UPF</small></span></li>
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="6" ry="2.5"/><path d="M3 7v5c0 1.4 2.7 2.5 6 2.5M15 7v3"/><path d="M3 12v5c0 1.4 2.7 2.5 6 2.5"/><circle cx="17" cy="16" r="4.5"/><path d="M17 13.8V16l1.5 1"/></svg></span><span><strong>IN Charging</strong><small>SDP · AIR · OCC</small></span></li>
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h12"/><circle cx="17" cy="6" r="2"/><circle cx="19" cy="18" r="2"/></svg></span><span><strong>Signalling</strong><small>Diameter · SS7 · GTP</small></span></li>
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M5.5 11h3l1.5-3 2.5 6 1.5-3h4.5M9 21h6M12 17v4"/></svg></span><span><strong>Service Assurance</strong><small>Anritsu MasterClaw</small></span></li>
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 4.5 5.6v5.6c0 4.7 3.1 8.5 7.5 10 4.4-1.5 7.5-5.3 7.5-10V5.6Z"/><path d="m8.6 12 2.4 2.4 4.4-4.6"/></svg></span><span><strong>Telecom Security</strong><small>MBSS · RBAC · VAPT</small></span></li>
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.4 1.6A3.8 3.8 0 0 1 17.5 18Z"/><path d="M9 14h6M12 11v6"/></svg></span><span><strong>Cloud & NFV</strong><small>Azure · VMware</small></span></li>
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></span><span><strong>Automation</strong><small>Ansible · n8n</small></span></li>
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 15l1.6-6h1.8l1.6 6M10 13h4M3 9h3M3 15h3M18 9h3M18 15h3M9 3v3M15 3v3M9 18v3M15 18v3"/></svg></span><span><strong>AI in Operations</strong><small>Log & KPI analysis</small></span></li>
+      <li><span class="stack-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"/></svg></span><span><strong>Technical Leadership</strong><small>Team of 12 · RFP · governance</small></span></li>
     </ul>
-    <div>
-      <h3 style="margin-bottom:10px">Key certifications</h3>
-      <ul class="check">
-        <li>Capgemini L2 Industry Certification – Telecommunications (2024)</li>
-        <li>Ericsson Charging System – ETCP Professional</li>
-        <li>Microsoft Azure Fundamentals (AZ-900)</li>
-        <li>Fortinet Certified Fundamentals in Cybersecurity (2026)</li>
+  </div>
+</section>
+
+<section class="evolution" aria-label="Mobile network generations">
+  <div class="container evolution-grid">
+    <div class="evo-text reveal"><span class="eyebrow">Across every generation</span><h2>From 2G voice to 5G standalone core</h2>
+    <p>Hands-on delivery across GSM / UMTS circuit-switched core, GPRS and EPC packet core, VoLTE and cloud-native 5G Core, with active interest in how 6G will shape network operations.</p>
+    <ul class="gen-pills"><li>2G</li><li>3G</li><li>4G LTE</li><li>5G SA</li><li class="next">6G · exploring</li></ul></div>
+    <figure class="evo-photo reveal"><img src="/images/photos/1g-to-6g.jpg" alt="Mobile phones from 1G to 6G, illustrating the generations of mobile networks" width="1366" height="490" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">About</span><h2>Professional summary</h2></div>
+    <div class="about">
+      <aside class="about-aside">
+        <figure class="about-photo"><img src="/images/photos/tower-sunset.jpg" alt="Mobile network towers with microwave and sector antennas at dusk" width="738" height="390" loading="lazy" decoding="async"></figure>
+        <ul class="about-facts">
+          <li><span>Current role</span><span>Senior Telecom Expert</span></li>
+          <li><span>Organisation</span><span>Capgemini Engineering</span></li>
+          <li><span>Leadership</span><span>Team of 12 engineers</span></li>
+          <li><span>Experience</span><span>18+ years</span></li>
+          <li><span>Base</span><span>Chennai, India</span></li>
+          <li><span>Languages</span><span>English, Tamil, Hindi, Malayalam</span></li>
+        </ul>
+      </aside>
+      <div class="about-body">
+        <p class="lead">Senior Telecom Expert and technical leader with more than eighteen years in mobile core networks, spanning circuit-switched and packet-switched core, Intelligent Network charging, OSS service assurance and telecom security.</p>
+        <p>At Capgemini Engineering he leads a team of twelve engineers delivering Anritsu MasterClaw service assurance and MBSS security hardening for European operators: Odido in the Netherlands, Orange in France, Romania and Poland, and Vodafone Greece. His remit covers probe-based monitoring of multi-vendor 2G–5G core networks, 24x7 incident and escalation governance, and operations aligned with operator security baselines and GDPR.</p>
+        <p>As a technical leader he sets the engineering direction for the team, reviews designs and methods of procedure before changes reach live networks, coaches engineers on root cause analysis, and acts as the technical point of contact in client governance and service reviews. He also contributes solution input to RFP responses and network proposals.</p>
+        <p>His foundation was built in the network itself. At Ericsson he integrated and commissioned the Ericsson Charging System (SDP, AIR, OCC) for MTN South Africa, Grameenphone, Vodafone India, Bharti Airtel and Digicel, with subscriber migrations and geo-redundant, virtualised deployments completed without service impact. At Plintron he planned and optimised the packet core for Lycamobile's European MVNO footprint, launching LTE and HSPA+, deploying PCRF and DPI policy control, and establishing GRX interconnects with KPN, Vodafone Germany, Swisscom and O2 UK. He began his career at Nokia Siemens Networks in circuit-switched core operations for Bharti Airtel.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise" class="section alt">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Expertise</span><h2>Core competencies</h2><p>One end-to-end view of the mobile network: from call control and data sessions in the core, through real-time charging, to the monitoring and security that keep services reliable.</p></div>
+    <div class="pillars">
+      <div class="pillar reveal"><span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L17 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 5 6a2 2 0 0 1 2-2Z"/></svg></span><h3>Circuit Switched Core</h3><p>MSC / MSS, MGW and HLR on Nokia DX200 and IPA2800: call setup, location updates, subscriber authentication and SS7 signalling analysis (MAP, CAP, SIGTRAN).</p></div>
+      <div class="pillar reveal"><span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><circle cx="12" cy="10" r="2.2"/><path d="M7 7l3 2M17 7l-3 2M12 12.2v3.6"/></svg></span><h3>Packet Switched Core</h3><p>SGSN / GGSN, MME, SGW / PGW and 5G Core (AMF, SMF, UPF): DNS and APN design, IP pools, PCRF / PCEF policy control, DPI and QoS, geo-redundancy and capacity planning.</p></div>
+      <div class="pillar reveal"><span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="6" ry="2.5"/><path d="M3 7v5c0 1.4 2.7 2.5 6 2.5M15 7v3"/><path d="M3 12v5c0 1.4 2.7 2.5 6 2.5"/><circle cx="17" cy="16" r="4.5"/><path d="M17 13.8V16l1.5 1"/></svg></span><h3>IN Charging</h3><p>Ericsson Charging System (SDP, AIR, OCC) and online charging: real-time voice and data rating, subscriber migration, UAT and CDR validation that protects revenue.</p></div>
+      <div class="pillar reveal"><span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M5.5 11h3l1.5-3 2.5 6 1.5-3h4.5M9 21h6M12 17v4"/></svg></span><h3>OSS Service Assurance</h3><p>Probe-based monitoring on Anritsu MasterClaw, KPI analytics, and 24x7 incident, problem and escalation management under operator SLAs.</p></div>
+      <div class="pillar reveal"><span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 4.5 5.6v5.6c0 4.7 3.1 8.5 7.5 10 4.4-1.5 7.5-5.3 7.5-10V5.6Z"/><path d="m8.6 12 2.4 2.4 4.4-4.6"/></svg></span><h3>Telecom Security</h3><p>MBSS hardening at OS, application and network level, HMI security and RBAC for privileged access, patch and vulnerability management, GDPR-aligned operations.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Career</span><h2>Professional experience</h2><p>From core network operations at Nokia Siemens Networks to leading European service assurance and security programmes at Capgemini Engineering.</p></div>
+    <div class="timeline">
+      <article class="employer reveal">
+        <div class="employer-head"><h3>Capgemini Engineering</h3><p>Jun 2019 – Present</p></div>
+        <div><div class="role"><h4>Senior Telecom Expert — OSS Service Assurance &amp; Telecom Security</h4><span class="period">Apr 2025 – Present</span><ul><li>Leads a team of 12 engineers delivering OSS service assurance and network monitoring on Anritsu MasterClaw for Odido (formerly T-Mobile Netherlands), Orange France, Orange Romania, Orange Poland and Vodafone Greece.</li><li>Accountable for integration, deployment and lifecycle operations of probe-based monitoring across multi-vendor 2G, 3G, 4G and 5G core networks.</li><li>Directs security hardening against operator MBSS baselines at OS, application and network level; implemented HMI security and role-based access control for privileged access.</li><li>Runs 24x7 incident, problem and escalation management with SLA and KPI reporting, keeping operations GDPR-compliant for EU operators; contributes to RFP responses and client governance reviews.</li><li>Reduced manual effort by around 20% by automating repetitive tasks with Ansible and n8n and introducing AI-assisted log analysis.</li></ul></div><div class="role"><h4>Telecom Solution Lead — OSS Integration &amp; Deployment</h4><span class="period">Apr 2022 – Mar 2025</span><ul><li>Led OSS integration and deployment programmes for European operators on Anritsu MasterClaw with a team of 10 engineers — from design through QA and release readiness to handover into operations.</li><li>Produced KPI analysis and audit reports for customer service reviews; technical point of contact in client governance and Agile/Scrum ceremonies.</li><li>Implemented MBSS and HMI cybersecurity controls, reducing identified vulnerabilities by 30%.</li></ul></div><div class="role"><h4>Technical Operations Lead — OSS Service Assurance (24x7)</h4><span class="period">Jul 2021 – Mar 2022</span><ul><li>Led an 18-engineer 24x7 support organisation in a managed-services model, owning SLA compliance and KPI reporting.</li><li>Introduced ticket-quality reviews and trend analysis that reduced repeat incidents.</li></ul></div><div class="role"><h4>Senior Technical Lead — OSS Service Assurance</h4><span class="period">Jun 2019 – Jun 2021</span><ul><li>Level-2 escalation point for complex mobile core and signalling faults.</li><li>Drove root cause analysis and engineer coaching that improved first-time-fix rates.</li></ul></div></div>
+      </article>
+      <article class="employer reveal">
+        <div class="employer-head"><h3>Ericsson</h3><p>May 2016 – May 2019</p></div>
+        <div><div class="role"><h4>Senior Solution Integrator — BSS Charging Systems (IN Voice &amp; Data)</h4><span class="period">May 2016 – May 2019</span><ul><li>Installed, integrated and commissioned the Ericsson Charging System (SDP, AIR, OCC) with mobile core, CRM, billing and mediation platforms over Diameter and SS7.</li><li>Delivered subscriber migrations, load balancing, geo-redundancy and virtualised node deployments with no service impact at cutover; authored MOPs and solution design documents.</li><li>Protected operator revenue through UAT, business-logic validation and CDR verification for MTN South Africa, Grameenphone, Vodafone India, Bharti Airtel and Digicel.</li><li>Contributed to hardware modernisation and security implementation on charging platforms.</li></ul></div></div>
+      </article>
+      <article class="employer reveal">
+        <div class="employer-head"><h3>Plintron Global Technologies</h3><p>Jun 2012 – May 2016</p></div>
+        <div><div class="role"><h4>Lead Engineer — Packet Core Network Planning</h4><span class="period">Jun 2012 – May 2016</span><ul><li>Owned packet core planning, capacity forecasting and optimisation for Lycamobile (multi-country European MVNO) and Plintron Americas MVNO programmes.</li><li>Supported a greenfield data-centre build for Plintron Americas; deployed a new GGSN in Sydney and established geo-redundancy in London.</li><li>Implemented PCRF, DPI, APNs and IP pools and integrated Gx/Gy with charging; upgraded the Huawei GGSN 9811.</li><li>Delivered LTE and HSPA+ launches and GRX interconnects with KPN, Vodafone Germany, Swisscom and O2 UK.</li></ul></div></div>
+      </article>
+      <article class="employer reveal">
+        <div class="employer-head"><h3>Videocon Telecommunications</h3><p>Oct 2011 – Jun 2012</p></div>
+        <div><div class="role"><h4>Senior Engineer — NSS &amp; Packet Core Operations</h4><span class="period">Oct 2011 – Jun 2012</span><ul><li>Operated the Nokia packet core (SGSN, GGSN, firewall, Lawful Interception): fault management, RCA, KPI and PDP-session monitoring, and APN configuration.</li></ul></div></div>
+      </article>
+      <article class="employer reveal">
+        <div class="employer-head"><h3>Nokia Siemens Networks</h3><p>Aug 2008 – Oct 2011</p></div>
+        <div><div class="role"><h4>NSS Engineer — Fault Management (CS Core)</h4><span class="period">Aug 2008 – Oct 2011</span><ul><li>Fault management for Bharti Airtel in Mumbai and Maharashtra on Nokia DX200 and IPA2800 MSC and MGW platforms, including SS7 signalling analysis.</li><li>Built a strong foundation in GSM/UMTS core systems and network operations.</li></ul></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section alt">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Key projects</span><h2>Selected programmes and outcomes</h2><p>Engagements across service assurance, security, charging and packet core, each with its scope and the result it delivered.</p></div>
+    <div class="projects">
+      <article class="project reveal">
+        <span class="tag">Service assurance</span><h3>Pan-European OSS service assurance</h3><div class="client">Odido · Orange France, Romania, Poland · Vodafone Greece</div>
+        <dl><dt>Scope</dt><dd>Integration, deployment and lifecycle operation of Anritsu MasterClaw probe monitoring across multi-vendor 2G–5G cores, delivered as a 24x7 managed service.</dd><dt>Outcome</dt><dd>Team of 12 engineers; SLA and KPI reporting to each operator; GDPR-compliant operations for EU customers.</dd></dl>
+      </article>
+      <article class="project reveal">
+        <span class="tag">Telecom security</span><h3>MBSS hardening and privileged access control</h3><div class="client">European operator OSS estate</div>
+        <dl><dt>Scope</dt><dd>OS, application and network hardening against operator MBSS baselines, HMI security and role-based access control for privileged users.</dd><dt>Outcome</dt><dd>30% reduction in identified vulnerabilities; audit-ready evidence for operator security reviews.</dd></dl>
+      </article>
+      <article class="project reveal">
+        <span class="tag">OSS integration</span><h3>OSS integration and deployment programmes</h3><div class="client">European operators · Capgemini Engineering</div>
+        <dl><dt>Scope</dt><dd>End-to-end delivery from design through QA and release readiness to handover into operations, run within Agile / Scrum ceremonies.</dd><dt>Outcome</dt><dd>Team of 10; KPI analysis and audit reports for customer service reviews.</dd></dl>
+      </article>
+      <article class="project reveal">
+        <span class="tag">Automation &amp; AI</span><h3>Automated and AI-assisted operations</h3><div class="client">OSS service assurance operations</div>
+        <dl><dt>Scope</dt><dd>Ansible and n8n automation of health checks, backups and script preparation, combined with AI-assisted log and KPI analysis.</dd><dt>Outcome</dt><dd>Around 20% of manual operational effort removed.</dd></dl>
+      </article>
+      <article class="project reveal">
+        <span class="tag">Managed services</span><h3>24x7 operations transformation</h3><div class="client">OSS service assurance operations</div>
+        <dl><dt>Scope</dt><dd>Led an 18-engineer support organisation in a managed-services model, owning SLA compliance and KPI reporting.</dd><dt>Outcome</dt><dd>Ticket-quality reviews and trend analysis reduced repeat incidents and improved first-time-fix rates.</dd></dl>
+      </article>
+      <article class="project reveal">
+        <span class="tag">IN charging</span><h3>Ericsson Charging System deployments</h3><div class="client">MTN South Africa · Grameenphone · Vodafone India · Bharti Airtel · Digicel</div>
+        <dl><dt>Scope</dt><dd>SDP, AIR and OCC integration with mobile core, CRM, billing and mediation over Diameter and SS7; MOPs and solution design documents.</dd><dt>Outcome</dt><dd>Subscriber migrations, geo-redundancy and virtualised nodes with no service impact at cutover.</dd></dl>
+      </article>
+      <article class="project reveal">
+        <span class="tag">Packet core</span><h3>Greenfield packet core and geo-redundancy</h3><div class="client">Plintron Americas · Lycamobile</div>
+        <dl><dt>Scope</dt><dd>Greenfield data-centre packet core build, new GGSN in Sydney, geo-redundant site in London, Huawei GGSN 9811 upgrade.</dd><dt>Outcome</dt><dd>Capacity forecasting and optimisation across multi-country MVNO networks.</dd></dl>
+      </article>
+      <article class="project reveal">
+        <span class="tag">Packet core</span><h3>LTE and HSPA+ launches for a European MVNO</h3><div class="client">Lycamobile (UK &amp; Europe)</div>
+        <dl><dt>Scope</dt><dd>PCRF and DPI policy control, APN and IP-pool design, Gx / Gy charging integration.</dd><dt>Outcome</dt><dd>GRX interconnects established with KPN, Vodafone Germany, Swisscom and O2 UK.</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="europe" class="section europe">
+  <div class="container">
+    <div class="europe-grid">
+      <div class="reveal">
+        <div class="section-head"><span class="eyebrow">European delivery</span><h2>Working with European operators</h2><p>Day-to-day delivery for operators across Western, Central and Southern Europe, built on governance discipline, clear written communication and respect for local regulatory and working practices.</p></div>
+        <ul class="markets"><li>Netherlands</li><li>France</li><li>Romania</li><li>Poland</li><li>Greece</li><li>United Kingdom</li><li>Germany</li><li>Switzerland</li></ul>
+      </div>
+      <div class="europe-points">
+        <div class="ep reveal"><span class="ep-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"/></svg></span><div><h3>Client governance</h3><p>Technical point of contact in operator governance and service reviews, presenting KPI trends, audit findings and improvement plans.</p></div></div>
+        <div class="ep reveal"><span class="ep-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><div><h3>Clear, structured communication</h3><p>Change requests, MOPs, RCA reports and escalation updates written for operator engineering and management audiences.</p></div></div>
+        <div class="ep reveal"><span class="ep-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 4.5 5.6v5.6c0 4.7 3.1 8.5 7.5 10 4.4-1.5 7.5-5.3 7.5-10V5.6Z"/><path d="m8.6 12 2.4 2.4 4.4-4.6"/></svg></span><div><h3>Compliance by default</h3><p>Operations run to EU data-protection expectations (GDPR) and to each operator's MBSS security baseline.</p></div></div>
+        <div class="ep reveal"><span class="ep-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg></span><div><h3>Distributed delivery</h3><p>Offshore delivery aligned to European working hours, with Agile / Scrum ceremonies shared with customer teams.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="architecture" class="section alt arch-section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Network architecture</span><h2>End-to-end mobile network, 2G to 5G</h2><p>How the radio, core, policy, charging and assurance domains connect, with the 3GPP interfaces between them. Highlighted blocks are the domains I have integrated, operated, assured or secured.</p></div>
+    <div class="arch-wrap reveal"><svg class="arch" viewBox="0 0 1120 700" role="img" aria-labelledby="arch-t arch-d">
+  <title id="arch-t">End-to-end mobile network architecture, 2G to 5G</title>
+  <desc id="arch-d">Radio access connects to the circuit-switched core and to the packet-switched core across 2G/3G, 4G EPC and 5G standalone. Gateways reach the internet and IMS services. Subscriber data, policy, online charging and DNS serve the core over MAP, Diameter and service-based interfaces. OSS probes take mirrored interface traffic for KPI analytics, fault management and SLA reporting, and security controls apply across all layers.</desc>
+
+  <text x="20" y="30" class="ad-h">Radio access</text><line x1="20" y1="38" x2="210" y2="38" class="ad-hr"/>
+  <text x="272" y="30" class="ad-h">Mobile core</text><line x1="272" y1="38" x2="740" y2="38" class="ad-hr"/>
+  <text x="800" y="30" class="ad-h">Subscriber data, policy and charging</text><line x1="800" y1="38" x2="1100" y2="38" class="ad-hr"/>
+
+  <text x="272" y="86" class="ad-row">Circuit switched (CS)</text>
+  <text x="272" y="180" class="ad-row">Packet switched · 2G / 3G</text>
+  <text x="272" y="274" class="ad-row">Packet switched · 4G EPC</text>
+  <text x="272" y="368" class="ad-row">Packet switched · 5G SA core</text>
+
+  <g class="ad-box"><rect x="20" y="96" width="190" height="140" rx="6"/><text x="115" y="163" text-anchor="middle" class="ad-t">2G / 3G RAN</text><text x="115" y="179" text-anchor="middle" class="ad-s">BTS · BSC · NodeB · RNC</text></g>
+  <g class="ad-box"><rect x="20" y="284" width="190" height="46" rx="6"/><text x="115" y="304" text-anchor="middle" class="ad-t">4G RAN</text><text x="115" y="320" text-anchor="middle" class="ad-s">eNodeB</text></g>
+  <g class="ad-box"><rect x="20" y="378" width="190" height="46" rx="6"/><text x="115" y="398" text-anchor="middle" class="ad-t">5G RAN</text><text x="115" y="414" text-anchor="middle" class="ad-s">gNodeB</text></g>
+
+  <g class="ad-box hl"><rect x="272" y="96" width="116" height="46" rx="6"/><text x="330" y="116" text-anchor="middle" class="ad-t">MSC / MSS</text><text x="330" y="132" text-anchor="middle" class="ad-s">call control</text></g>
+  <g class="ad-box hl"><rect x="448" y="96" width="116" height="46" rx="6"/><text x="506" y="116" text-anchor="middle" class="ad-t">MGW</text><text x="506" y="132" text-anchor="middle" class="ad-s">media gateway</text></g>
+  <g class="ad-box"><rect x="624" y="96" width="116" height="46" rx="6"/><text x="682" y="116" text-anchor="middle" class="ad-t">PSTN / IMS</text><text x="682" y="132" text-anchor="middle" class="ad-s">interconnect</text></g>
+  <g class="ad-box hl"><rect x="272" y="190" width="116" height="46" rx="6"/><text x="330" y="210" text-anchor="middle" class="ad-t">SGSN</text><text x="330" y="226" text-anchor="middle" class="ad-s">mobility · sessions</text></g>
+  <g class="ad-box hl"><rect x="624" y="190" width="116" height="46" rx="6"/><text x="682" y="210" text-anchor="middle" class="ad-t">GGSN</text><text x="682" y="226" text-anchor="middle" class="ad-s">gateway to PDN</text></g>
+  <g class="ad-box hl"><rect x="272" y="284" width="116" height="46" rx="6"/><text x="330" y="304" text-anchor="middle" class="ad-t">MME</text><text x="330" y="320" text-anchor="middle" class="ad-s">mobility · signalling</text></g>
+  <g class="ad-box hl"><rect x="448" y="284" width="116" height="46" rx="6"/><text x="506" y="304" text-anchor="middle" class="ad-t">SGW</text><text x="506" y="320" text-anchor="middle" class="ad-s">serving gateway</text></g>
+  <g class="ad-box hl"><rect x="624" y="284" width="116" height="46" rx="6"/><text x="682" y="304" text-anchor="middle" class="ad-t">PGW</text><text x="682" y="320" text-anchor="middle" class="ad-s">PDN gateway</text></g>
+  <g class="ad-box hl"><rect x="272" y="378" width="116" height="46" rx="6"/><text x="330" y="398" text-anchor="middle" class="ad-t">AMF</text><text x="330" y="414" text-anchor="middle" class="ad-s">access · mobility</text></g>
+  <g class="ad-box hl"><rect x="448" y="378" width="116" height="46" rx="6"/><text x="506" y="398" text-anchor="middle" class="ad-t">SMF</text><text x="506" y="414" text-anchor="middle" class="ad-s">session mgmt</text></g>
+  <g class="ad-box hl"><rect x="624" y="378" width="116" height="46" rx="6"/><text x="682" y="398" text-anchor="middle" class="ad-t">UPF</text><text x="682" y="414" text-anchor="middle" class="ad-s">user plane</text></g>
+
+  <line x1="210" y1="119" x2="272" y2="119" class="ad-link flow"/><text x="241" y="113" text-anchor="middle" class="ad-if">A / Iu-CS</text>
+  <line x1="210" y1="213" x2="272" y2="213" class="ad-link flow"/><text x="241" y="207" text-anchor="middle" class="ad-if">Gb / Iu-PS</text>
+  <line x1="210" y1="307" x2="272" y2="307" class="ad-link flow"/><text x="241" y="301" text-anchor="middle" class="ad-if">S1</text>
+  <line x1="210" y1="401" x2="272" y2="401" class="ad-link flow"/><text x="241" y="395" text-anchor="middle" class="ad-if">N2 / N3</text>
+  <line x1="388" y1="119" x2="448" y2="119" class="ad-link flow"/><text x="418" y="113" text-anchor="middle" class="ad-if">Mc</text>
+  <line x1="564" y1="119" x2="624" y2="119" class="ad-link flow"/><text x="594" y="113" text-anchor="middle" class="ad-if">ISUP</text>
+  <line x1="388" y1="213" x2="624" y2="213" class="ad-link flow"/><text x="506" y="207" text-anchor="middle" class="ad-if">Gn / Gp (GTP)</text>
+  <line x1="388" y1="307" x2="448" y2="307" class="ad-link flow"/><text x="418" y="301" text-anchor="middle" class="ad-if">S11</text>
+  <line x1="564" y1="307" x2="624" y2="307" class="ad-link flow"/><text x="594" y="301" text-anchor="middle" class="ad-if">S5 / S8</text>
+  <line x1="388" y1="401" x2="448" y2="401" class="ad-link flow"/><text x="418" y="395" text-anchor="middle" class="ad-if">N11</text>
+  <line x1="564" y1="401" x2="624" y2="401" class="ad-link flow"/><text x="594" y="395" text-anchor="middle" class="ad-if">N4</text>
+
+  <g class="ad-box"><rect x="272" y="462" width="468" height="40" rx="6"/><text x="506" y="487" text-anchor="middle" class="ad-t">Internet · PDN · IMS / VoLTE services</text></g>
+  <line x1="682" y1="424" x2="682" y2="462" class="ad-link flow"/><text x="730" y="445" text-anchor="middle" class="ad-if">Gi / SGi / N6</text>
+
+  <line x1="766" y1="106" x2="766" y2="494" class="ad-bus"/>
+  <text x="760" y="267" text-anchor="middle" class="ad-if" transform="rotate(-90 760 267)">MAP · Diameter · SBA</text>
+  <line x1="740" y1="106" x2="766" y2="106" class="ad-link ctl"/><line x1="740" y1="200" x2="766" y2="200" class="ad-link ctl"/><line x1="740" y1="294" x2="766" y2="294" class="ad-link ctl"/><line x1="740" y1="388" x2="766" y2="388" class="ad-link ctl"/>
+  <g class="ad-box hl"><rect x="800" y="96" width="300" height="46" rx="6"/><text x="950" y="116" text-anchor="middle" class="ad-t">HLR / HSS / UDM</text><text x="950" y="132" text-anchor="middle" class="ad-s">subscriber data · MAP · S6a · N8</text></g>
+  <g class="ad-box hl"><rect x="800" y="190" width="300" height="46" rx="6"/><text x="950" y="210" text-anchor="middle" class="ad-t">PCRF / PCF</text><text x="950" y="226" text-anchor="middle" class="ad-s">policy & QoS · Gx · N7</text></g>
+  <g class="ad-box hl"><rect x="800" y="284" width="300" height="46" rx="6"/><text x="950" y="304" text-anchor="middle" class="ad-t">OCS / CHF</text><text x="950" y="320" text-anchor="middle" class="ad-s">online charging · Gy · Ro · N40</text></g>
+  <g class="ad-box hl"><rect x="800" y="378" width="300" height="46" rx="6"/><text x="950" y="398" text-anchor="middle" class="ad-t">DNS</text><text x="950" y="414" text-anchor="middle" class="ad-s">APN / NF resolution</text></g>
+  <g class="ad-box hl"><rect x="800" y="462" width="300" height="40" rx="6"/><text x="950" y="479" text-anchor="middle" class="ad-t">STP · DRA · GRX / IPX</text><text x="950" y="495" text-anchor="middle" class="ad-s">signalling & roaming</text></g>
+  <line x1="766" y1="119" x2="800" y2="119" class="ad-link ctl"/><line x1="766" y1="213" x2="800" y2="213" class="ad-link ctl"/><line x1="766" y1="307" x2="800" y2="307" class="ad-link ctl"/><line x1="766" y1="401" x2="800" y2="401" class="ad-link ctl"/>
+  <line x1="766" y1="482" x2="800" y2="482" class="ad-link ctl"/>
+
+  <text x="20" y="548" class="ad-h">OSS service assurance</text><line x1="20" y1="556" x2="1100" y2="556" class="ad-hr"/>
+  <g class="ad-box hl"><rect x="20" y="566" width="200" height="50" rx="6"/><text x="120" y="588" text-anchor="middle" class="ad-t">Passive probes</text><text x="120" y="604" text-anchor="middle" class="ad-s">mirrored interface traffic</text></g><line x1="220" y1="591" x2="240" y2="591" class="ad-link flow"/><g class="ad-box"><rect x="240" y="566" width="200" height="50" rx="6"/><text x="340" y="588" text-anchor="middle" class="ad-t">xDR & KPI analytics</text><text x="340" y="604" text-anchor="middle" class="ad-s">session and call records</text></g><line x1="440" y1="591" x2="460" y2="591" class="ad-link flow"/><g class="ad-box"><rect x="460" y="566" width="200" height="50" rx="6"/><text x="560" y="588" text-anchor="middle" class="ad-t">Fault & alarm management</text><text x="560" y="604" text-anchor="middle" class="ad-s">24x7 NOC</text></g><line x1="660" y1="591" x2="680" y2="591" class="ad-link flow"/><g class="ad-box"><rect x="680" y="566" width="200" height="50" rx="6"/><text x="780" y="588" text-anchor="middle" class="ad-t">Incident & SLA reporting</text><text x="780" y="604" text-anchor="middle" class="ad-s">problem · escalation · reviews</text></g><line x1="880" y1="591" x2="900" y2="591" class="ad-link flow"/><g class="ad-box hl"><rect x="900" y="566" width="200" height="50" rx="6"/><text x="1000" y="588" text-anchor="middle" class="ad-t">Automation & AI ops</text><text x="1000" y="604" text-anchor="middle" class="ad-s">scripts · log analysis</text></g>
+  <line x1="312" y1="508" x2="312" y2="566" class="ad-link tap"/><line x1="506" y1="508" x2="506" y2="566" class="ad-link tap"/><line x1="664" y1="508" x2="664" y2="566" class="ad-link tap"/>
+  <text x="20" y="530" class="ad-if" text-anchor="start">Probe taps on S1 · S11 · Gn · Gx · Gy · N2 · MAP</text>
+
+  <g class="ad-sec"><rect x="20" y="638" width="1080" height="46" rx="6"/>
+  <text x="40" y="666" class="ad-sec-t">Security and compliance across all layers</text>
+  <text x="1080" y="666" text-anchor="end" class="ad-sec-s">MBSS hardening (OS · application · network) · RBAC for privileged access · patch &amp; vulnerability management · GDPR</text></g>
+</svg></div>
+    <div class="arch-legend"><span><i class="lg-hl"></i> Hands-on delivery</span><span><i class="lg-flow"></i> User and signalling path</span><span><i class="lg-ctl"></i> Subscriber, policy and charging control</span><span><i class="lg-tap"></i> Probe tap</span></div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Capabilities</span><h2>Technical and leadership competencies</h2></div>
+    <div class="matrix">
+      <div class="matrix-row"><h3>Circuit Switched Core (CS)</h3><ul class="chips"><li>MSC / MSS</li><li>MGW</li><li>HLR / VLR</li><li>Voice call setup</li><li>SIM registration &amp; location update</li><li>Subscriber authentication</li><li>SS7 signalling (MAP, CAP)</li><li>Nokia DX200 &amp; IPA2800</li></ul></div>
+      <div class="matrix-row"><h3>Packet Switched Core (PS)</h3><ul class="chips"><li>SGSN / GGSN</li><li>MME</li><li>SGW / PGW</li><li>5G Core: AMF / SMF / UPF</li><li>DNS &amp; APN design</li><li>PCRF / PCEF</li><li>DPI &amp; QoS</li><li>IP pool design</li><li>Geo-redundancy</li><li>Capacity planning</li></ul></div>
+      <div class="matrix-row"><h3>Charging &amp; BSS</h3><ul class="chips"><li>Ericsson Charging System (SDP, AIR, OCC)</li><li>Online Charging System (OCS)</li><li>IN charging</li><li>Subscriber migration</li><li>UAT &amp; CDR validation</li><li>Mediation &amp; billing integration</li></ul></div>
+      <div class="matrix-row"><h3>Protocols &amp; Standards</h3><ul class="chips"><li>Diameter (Gx, Gy, Ro)</li><li>SS7 / SIGTRAN</li><li>CAP / MAP</li><li>GTP</li><li>RADIUS / AAA</li><li>SIP</li><li>DNS, TCP/IP, REST</li><li>3GPP, ITU-T</li></ul></div>
+      <div class="matrix-row"><h3>OSS &amp; Service Assurance</h3><ul class="chips"><li>Anritsu MasterClaw</li><li>Probe-based monitoring</li><li>Kafka</li><li>Grafana / Nagios</li><li>KPI analytics</li><li>Incident &amp; problem management</li><li>SLA governance</li><li>ServiceNow / Jira</li></ul></div>
+      <div class="matrix-row"><h3>Telecom Security</h3><ul class="chips"><li>MBSS hardening</li><li>HMI security</li><li>RBAC &amp; privileged access</li><li>Patch &amp; vulnerability management</li><li>VAPT</li><li>GDPR</li><li>ISO 27001 (working knowledge)</li></ul></div>
+      <div class="matrix-row"><h3>Radio &amp; Platforms</h3><ul class="chips"><li>2G / 3G / 4G LTE / 5G</li><li>HSPA+ / VoLTE</li><li>Huawei GGSN 9811</li><li>Linux</li></ul></div>
+      <div class="matrix-row"><h3>Cloud, Data &amp; Automation</h3><ul class="chips"><li>Microsoft Azure</li><li>VMware</li><li>NFV / SDN</li><li>Microservices</li><li>Ansible</li><li>n8n</li><li>AI-assisted log analysis</li><li>Hadoop / Vertica / Tableau</li></ul></div>
+      <div class="matrix-row"><h3>Leadership &amp; Delivery</h3><ul class="chips"><li>People management</li><li>Technical leadership</li><li>HLD / LLD &amp; solution design</li><li>Methods of Procedure (MOPs)</li><li>RFP &amp; network proposals</li><li>Stakeholder &amp; escalation governance</li><li>Agile / Scrum</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="innovation" aria-label="Automation and AI in OSS operations">
+  <div class="container innovation-grid">
+    <figure class="innov-photo reveal"><img src="/images/photos/ai-telecom.jpg" alt="Robotic hand beside a telecom tower, representing AI in network operations" width="700" height="393" loading="lazy" decoding="async"></figure>
+    <div class="reveal">
+      <span class="eyebrow">Automation and AI in OSS operations</span>
+      <h2>Less manual effort, faster root cause</h2>
+      <p>Practical automation and AI applied to everyday service assurance work, removing around 20% of manual effort while keeping operator SLAs, security baselines and GDPR obligations intact.</p>
+      <ul class="innov-points">
+        <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg><span>Automated health checks, configuration backups and routine script preparation with Ansible and n8n</span></li>
+        <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 15l1.6-6h1.8l1.6 6M10 13h4M3 9h3M3 15h3M18 9h3M18 15h3M9 3v3M15 3v3M9 18v3M15 18v3"/></svg><span>AI-assisted log analysis giving root-cause hints from KPI degradations and alarm alerts</span></li>
+        <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M5.5 11h3l1.5-3 2.5 6 1.5-3h4.5M9 21h6M12 17v4"/></svg><span>Trend analysis of incident and ticket data to spot recurring faults before they repeat</span></li>
+        <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h12"/><circle cx="17" cy="6" r="2"/><circle cx="19" cy="18" r="2"/></svg><span>Faster preparation of KPI summaries and audit reports for operator service reviews</span></li>
       </ul>
     </div>
   </div>
-</div></section>
+</section>
 
-<section class="band" id="skills"><div class="wrap">
-  <h2>Skills</h2>
-  <p class="lead">Depth shown by years of hands-on work in each area.</p>
-  <div class="bars" id="bars"></div>
-  <div class="cloud" id="cloud"></div>
-</div></section>
-
-<section class="band alt" id="experience"><div class="wrap">
-  <h2>Experience</h2>
-  <p class="lead">Eight roles from NOC fault management to leading European service assurance and security delivery.</p>
-  <ol class="tl" id="tl"></ol>
-</div></section>
-
-<section class="band" id="projects"><div class="wrap">
-  <h2>Projects</h2>
-  <p class="lead">Selected programmes – open each one for the challenge, approach and outcome.</p>
-  <div class="cards" id="cards"></div>
-</div></section>
-
-<section class="band alt" id="credentials"><div class="wrap">
-  <h2>Credentials</h2>
-  <p class="lead">Certifications, education and recognition.</p>
-  <div class="creds" id="creds"></div>
-  <h3 style="margin-bottom:10px">Honours and awards</h3>
-  <ul class="check" style="max-width:640px">
-    <li>XtraMile Award – Capgemini Engineering, Q2 2022</li>
-    <li>Process Innovation Award – Capgemini Engineering, Q4 2022</li>
-  </ul>
-</div></section>
-
-<section class="band" id="contact"><div class="wrap contact">
-  <div>
-    <h2>Let's talk</h2>
-    <p class="lead">Recruiters and hiring managers in the Netherlands and across Europe – I'd be glad to discuss senior core network, charging, OSS/BSS or telecom security roles.</p>
-    <ul class="ways">
-      <li><b>Email</b><a href="mailto:madhavan.official@outlook.com">madhavan.official@outlook.com</a></li>
-      <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/madhavanvijayakumar">linkedin.com/in/madhavanvijayakumar</a></li>
-      <li><b>Location</b>Chennai, India · open to relocation within Europe</li>
-    </ul>
+<section id="credentials" class="section alt">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Credentials</span><h2>Certifications, awards and education</h2></div>
+    <div class="creds">
+      <div><h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M7 8.5h10M7 12h6"/><circle cx="17" cy="16" r="3"/><path d="m15.5 18.5-.8 3 2.3-1 2.3 1-.8-3"/></svg> Certifications</h3><ul class="cred-list"><li><strong>Fortinet Certified Fundamentals in Cybersecurity</strong><span>Fortinet · 2026</span></li><li><strong>Capgemini L2 Industry Certification — Telecommunications</strong><span>Capgemini · 2024</span></li><li><strong>Microsoft Azure Fundamentals (AZ-900)</strong><span>Microsoft · 2024</span></li><li><strong>Scrum Fundamentals Certified (SFC)</strong><span>SCRUMstudy · 2023</span></li><li><strong>Ericsson Charging System — ETCP Professional</strong><span>Ericsson</span></li><li><strong>Capgemini Connected Manager</strong><span>Capgemini</span></li><li><strong>ISC² Candidate</strong><span>ISC² · Valid to Mar 2027</span></li></ul></div>
+      <div><h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 7.5 5-2.5 5 2.5-1.5-7.5"/><path d="m12 6.5.9 1.8 2 .3-1.4 1.4.3 2-1.8-.9-1.8.9.3-2-1.4-1.4 2-.3Z"/></svg> Awards</h3><ul class="cred-list"><li><strong>Delivery Excellence Award</strong><span>Capgemini Engineering · 2026</span></li><li><strong>WOW Award</strong><span>Capgemini Engineering · 2025</span></li><li><strong>Process Innovation Award</strong><span>Capgemini Engineering · 2023</span></li><li><strong>XtraMile Award</strong><span>Capgemini Engineering · 2022</span></li><li><strong>Spot Award — Best Performer</strong><span>Ericsson · 2018</span></li></ul></div>
+      <div><h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5Z"/><path d="M6.5 11v4.5c0 1.4 2.5 2.8 5.5 2.8s5.5-1.4 5.5-2.8V11M21.5 9v5"/></svg> Education</h3><ul class="cred-list"><li><strong>MBA, Financial Management</strong><span>University of Madras · 2023 – 2024</span></li><li><strong>B.Tech, Electronics &amp; Telecommunication Engineering</strong><span>JRN Rajasthan Vidyapeeth · 2009 – 2012</span></li><li><strong>Diploma, Electronics &amp; Communication Engineering</strong><span>ADJ Dharmambal Polytechnic College · 2005 – 2008</span></li></ul></div>
+    </div>
   </div>
-  <form id="f" novalidate>
-    <label for="n">Name<input id="n" name="n" autocomplete="name" required></label>
-    <label for="e">Email<input id="e" name="e" type="email" autocomplete="email" required></label>
-    <label for="m">Message<textarea id="m" name="m" required></textarea></label>
-    <div class="cta"><button class="btn hot" type="submit">Send message</button><button class="btn" type="button" id="copy">Copy email address</button></div>
-    <p id="note" role="status"></p>
-  </form>
-</div></section>
+</section>
+
+<section id="clients" class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Operators</span><h2>Operator networks supported</h2><p>Operators and MVNOs supported through Capgemini Engineering, Ericsson, Plintron and Nokia Siemens Networks.</p></div>
+    <ul class="clients"><li>Odido (Netherlands)</li><li>Orange France</li><li>Orange Romania</li><li>Orange Poland</li><li>Vodafone Greece</li><li>Lycamobile (UK &amp; Europe)</li><li>MTN South Africa</li><li>Grameenphone</li><li>Digicel</li><li>Vodafone India</li><li>Bharti Airtel</li><li>Vodafone Idea</li></ul>
+    <p class="regions"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg> Delivery footprint: Netherlands · France · Romania · Poland · Greece · United Kingdom · South Africa · Bangladesh · Jamaica · Australia · India</p>
+  </div>
+</section>
+
+<section id="insights" class="section alt">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Insights</span><h2>Articles on telecom operations</h2><p>Perspectives on 5G core evolution, charging, service assurance, security and AI in network operations.</p></div>
+    <div class="post-grid"><a href="/blog/5g-network-slicing/" class="post-card reveal" data-category="5G Evolution">
+  <div class="post-cover"><img src="/images/photos/tower-data-globe.jpg" alt="" width="738" height="414" loading="lazy" decoding="async"></div>
+  <div class="post-body"><span class="cat">5G Evolution</span><h3>5G Network Slicing: What Operators Must Get Right in the Core</h3><p>Network slicing is sold as a radio and orchestration story. In practice, its success is decided in the 5G Core — in policy, charging and assurance.</p>
+  <div class="meta"><time datetime="2026-11-28">28 November 2026</time><span>·</span><span>3 min read</span></div></div>
+</a>
+<a href="/blog/packet-core-evolution/" class="post-card reveal" data-category="Core Network Architecture">
+  <div class="post-cover"><img src="/images/photos/1g-to-6g.jpg" alt="" width="738" height="414" loading="lazy" decoding="async"></div>
+  <div class="post-body"><span class="cat">Core Network Architecture</span><h3>From GGSN to UPF: Two Decades of Packet Core Evolution</h3><p>A practitioner's view of how the mobile packet core moved from GPRS nodes to cloud-native 5G Core — and which lessons still matter.</p>
+  <div class="meta"><time datetime="2026-10-30">30 October 2026</time><span>·</span><span>3 min read</span></div></div>
+</a>
+<a href="/blog/telecom-security-best-practices/" class="post-card reveal" data-category="Telecom Security">
+  <div class="post-cover"><img src="/images/photos/5g-datacentre.jpg" alt="" width="738" height="414" loading="lazy" decoding="async"></div>
+  <div class="post-body"><span class="cat">Telecom Security</span><h3>Telecom Security in Practice: MBSS Hardening for OSS and Core Platforms</h3><p>Practical lessons from hardening multi-vendor OSS and core platforms against operator security baselines — and why process matters as much as configuration.</p>
+  <div class="meta"><time datetime="2026-09-24">24 September 2026</time><span>·</span><span>3 min read</span></div></div>
+</a></div>
+    <p style="margin-top:32px"><a href="/blog/" class="btn btn-outline">All articles →</a></p>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <img src="/images/photos/city-network.jpg" alt="" width="679" height="450" loading="lazy" decoding="async">
+  <div class="container">
+    <div class="contact">
+      <div class="reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Discuss a senior telecom role</h2>
+        <p>Open to senior roles in core networks, OSS / BSS service assurance and telecom security with European operators, vendors and consultancies, based in the Netherlands or elsewhere in Europe under the Highly Skilled Migrant route.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a class="c-link" href="mailto:madhavan.official@outlook.com"><span class="c-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span class="k">Email</span><span class="v">madhavan.official@outlook.com</span></a>
+        <a class="c-link" href="https://www.linkedin.com/in/madhavanvijayakumar/" target="_blank" rel="noopener noreferrer"><span class="c-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.4v.1M11.5 17v-6.5M11.5 13.2c0-1.8 1-2.8 2.4-2.8s2.1 1 2.1 2.8V17"/></svg></span><span class="k">LinkedIn</span><span class="v">/in/madhavanvijayakumar</span></a>
+        <a class="c-link" href="https://github.com/madhavan-vkm" target="_blank" rel="noopener noreferrer"><span class="c-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><span class="k">GitHub</span><span class="v">madhavan-vkm</span></a>
+        <div class="c-link"><span class="c-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span class="k">Location</span><span class="v">Chennai, India</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
-
-<footer><div class="wrap"><span>© 2026 Madhavan V</span><span>Chennai, India · Open to relocation within Europe</span></div></footer>
-
-<script>
-{
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const skills=[["Packet Core – GGSN/PGW, SGSN, PCRF/PCEF",9,"8+ yrs"],["Charging & BSS – Ericsson SDP/AIR/OCC",8,"Ericsson, 3 yrs"],["OSS Service Assurance & Monitoring",9,"7+ yrs"],["Diameter, SS7 & signalling protocols",10,"15+ yrs"],["Telecom Security – MBSS, RBAC, GDPR",7,"Current focus"],["Technical leadership & delivery",9,"People manager"]];
-document.getElementById('bars').innerHTML=skills.map(([n,v,y])=>`<div class="bar"><p>${esc(n)}<span>${esc(y)}</span></p><div class="track"><i style="width:${v*10}%"></i></div></div>`).join('');
-const tags=["Packet Core","GGSN / PGW","SGSN / MME","5G Core","PCRF / PCEF","Diameter Gx/Gy/Ro","SS7 / SIGTRAN","GTP","DPI & QoS","Ericsson SDP / AIR / OCC","Online Charging (OCS)","Anritsu MasterClaw","Kafka","Grafana","MBSS Hardening","HMI Security","RBAC","GDPR","Ansible","n8n","Microsoft Azure","VMware","HLD / LLD","MOPs","RFP & Network Proposals","Agile / Scrum","LTE / HSPA+","Nokia DX200 / IPA2800","Huawei GGSN 9811"];
-document.getElementById('cloud').innerHTML=tags.map(t=>`<span>${esc(t)}</span>`).join('');
-const roles=[
-["Apr 2025 – Present","Senior Telecom Expert – OSS Service Assurance & Telecom Security","Capgemini Engineering · Chennai","Lead OSS service assurance and telecom security for Odido, Orange (FR, RO, PL) and Vodafone Greece on Anritsu MasterClaw; people manager of 12 engineers. MBSS hardening, HMI security and RBAC, GDPR-aligned operations, 24x7 incident and escalation management, RFP responses."],
-["Apr 2022 – Mar 2025","Telecom Solution Lead – OSS Integration & Deployment","Capgemini Engineering · Chennai","Led MasterClaw integration and deployment for European operators with a 10-engineer team, from design and release readiness to QA and operational handover; KPI analysis and audit reports for service reviews."],
-["Jul 2021 – Mar 2022","Technical Operations Lead – OSS Service Assurance (24x7)","Capgemini Engineering · Chennai","Ran an 18-engineer 24x7 support organisation under a managed-services model, ensuring SLA compliance and reducing repeat incidents through trend analysis and KPI reporting."],
-["Jun 2019 – Jun 2021","Senior Technical Lead – OSS Service Assurance","Capgemini Engineering · Chennai","L2 escalation point for complex mobile core and signalling issues; root cause analysis and mentoring that raised first-time resolution."],
-["May 2016 – May 2019","Senior Solution Integrator – BSS Charging Systems","Ericsson · Chennai","Integrated and commissioned Ericsson SDP, AIR and OCC over Diameter and SS7; subscriber migrations, geo-redundancy and virtual node deployments with zero-impact cutovers for MTN, Grameenphone, Vodafone India, Bharti Airtel and Digicel."],
-["Jun 2012 – May 2016","Lead Engineer – Packet Core Network Planning","Plintron Global Technologies · Chennai","Packet core planning and optimisation for Lycamobile and Plintron Americas: capacity forecasting, PCRF/DPI/APN design, Gx/Gy integration, Huawei GGSN upgrades, LTE and HSPA+ launches, GRX integrations with KPN, Vodafone Germany, Swisscom and O2 UK."],
-["Oct 2011 – Jun 2012","Senior Engineer – NSS & Packet Core Operations","Videocon Telecommunications (Synergy) · Chennai","Operated Nokia SGSN, GGSN, firewall and Lawful Interception nodes: fault management, RCA, KPI and PDP session monitoring, APN configuration."],
-["Aug 2008 – Oct 2011","NSS Engineer – Fault Management (CS Core)","Nokia Siemens Networks · Noida","Fault management for Bharti Airtel Mumbai and Maharashtra on Nokia DX200 / IPA2800 MSC and MGW platforms, including SS7 signalling analysis."]];
-document.getElementById('tl').innerHTML=roles.map(([w,t,o,d])=>`<li><span class="when">${esc(w)}</span><h3>${esc(t)}</h3><p class="org">${esc(o)}</p><p class="d">${esc(d)}</p></li>`).join('');
-const projects=[
-["Pan-European OSS Service Assurance","Capgemini · Anritsu MasterClaw",["Service Assurance","Probes","KPI","24x7"],"Five Tier-1 operator networks across four countries needed consistent, real-time visibility of network and service quality.","Led integration, deployment and lifecycle operations of probe-based assurance across multi-vendor core networks, with a 12-engineer team running 24x7 incident, problem and escalation management.","Real-time network and service KPI visibility for operator NOC and engineering teams, with SLA reporting to customer stakeholders."],
-["Telecom Security Hardening & Compliance","Capgemini · Apr 2025 – Present",["MBSS","RBAC","Patching","GDPR"],"Assurance platforms inside EU operator networks must meet strict operator security baselines and data-protection rules.","Hardened OS, application and network layers to MBSS baselines; implemented HMI security and RBAC; drove patch and vulnerability remediation; embedded GDPR-aligned controls.","Stronger privileged-access governance and audit readiness for European operator customers."],
-["Greenfield Packet Core Data Centre","Plintron · Americas MVNO projects",["Packet Core","HLD/LLD","PCRF","Gx/Gy"],"New MVNO projects in the Americas needed a packet core site built from the ground up.","Supported site readiness, node installation and integration; contributed HLD/LLD, Visio network diagrams, IP/APN planning and MOPs; integrated PCRF and charging over Gx/Gy.","Packet core in service for the Americas projects and handed over to operations."],
-["GGSN Deployment & Geo-Redundancy","Plintron · Lycamobile",["GGSN","Geo-redundancy","Capacity","APN"],"Lycamobile's multi-country MVNO growth needed more packet core capacity and stronger service continuity.","Deployed and integrated a new Huawei GGSN in Sydney; implemented geo-redundancy in the London data centre; planned capacity, APNs, IP pools and Gx/Gy integration.","New capacity in Australia and a resilient London core, delivered through acceptance testing, cut-over and O&M handover."],
-["Charging System Deployments & Migrations","Ericsson · May 2016 – May 2019",["SDP / AIR / OCC","Diameter","Migration","UAT"],"Operators on several continents were deploying, upgrading and migrating real-time charging for millions of subscribers.","Integrated and commissioned SDP, AIR and OCC; planned subscriber and tariff migrations with rollback-ready MOPs; led upgrades, UAT and CDR validation.","Zero-impact cutovers and protected revenue for MTN South Africa, Grameenphone, Vodafone India, Bharti Airtel and Digicel."]];
-document.getElementById('cards').innerHTML=projects.map(([t,w,c,ch,ap,ou])=>`<article class="card"><h3>${esc(t)}</h3><p class="who">${esc(w)}</p><div class="chips">${c.map(x=>`<span>${esc(x)}</span>`).join('')}</div><details><summary>View case study</summary><h4>Challenge</h4><p>${esc(ch)}</p><h4>Approach</h4><p>${esc(ap)}</p><h4>Outcome</h4><p>${esc(ou)}</p></details></article>`).join('');
-const creds=[["Capgemini L2 Industry Certification – Telecommunications","Capgemini Engineering · Aug 2024"],["Ericsson Charging System – ETCP Professional","Ericsson"],["Microsoft Azure Fundamentals (AZ-900)","Microsoft"],["Fortinet Certified Fundamentals in Cybersecurity","Fortinet · Jun 2026"],["Scrum Fundamentals Certified (SFC)","SCRUMstudy · 2023"],["MBA, Financial Management","University of Madras · 2023 – 2024"],["B.Tech, Electronics & Telecommunication Engineering","JRN Rajasthan Vidyapeeth · 2009 – 2012"],["Diploma, Electronics & Communication Engineering","ADJ Dharmambal Polytechnic College · 2008"]];
-document.getElementById('creds').innerHTML=creds.map(([n,s])=>`<div class="cred"><h3>${esc(n)}</h3><small>${esc(s)}</small></div>`).join('');
-const EMAIL='madhavan.official@outlook.com', note=document.getElementById('note');
-document.getElementById('f').addEventListener('submit',ev=>{
-  ev.preventDefault();
-  const n=document.getElementById('n').value.trim(),e=document.getElementById('e').value.trim(),m=document.getElementById('m').value.trim();
-  if(!n||!/^\S+@\S+\.\S+$/.test(e)||!m){note.textContent='Please add your name, a valid email and a message.';return;}
-  const href=`mailto:${EMAIL}?subject=${encodeURIComponent('Hello from '+n)}&body=${encodeURIComponent(m+'\n\n'+n+' · '+e)}`;
-  try{window.location.href=href;}catch(_){}
-  note.textContent=`Your email app should open with this message. If it doesn't, write to ${EMAIL}.`;
-});
-document.getElementById('copy').addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText(EMAIL);note.textContent='Email address copied.';}
-  catch(_){note.textContent=`Copy blocked here – the address is ${EMAIL}.`;}
-});
-}
-</script>
+</div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-sig">
+      <div class="footer-brand"><svg class="logo-mark" width="42" height="42" viewBox="0 0 40 40" aria-hidden="true">
+  <path d="M20 2.5 35.2 11.2v17.6L20 37.5 4.8 28.8V11.2Z" fill="#0e2a4d" stroke="#5b9bd5" stroke-width="1.6"/>
+  <g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 15.5 15.5 30M20 15.5 24.5 30M16.6 26h6.8M17.6 21.6h4.8"/>
+  </g>
+  <circle cx="20" cy="14" r="1.9" fill="#5b9bd5"/>
+  <g fill="none" stroke="#5b9bd5" stroke-width="1.5" stroke-linecap="round">
+    <path d="M15.4 10.2a6.4 6.4 0 0 0 0 7.6M24.6 10.2a6.4 6.4 0 0 1 0 7.6"/>
+    <path d="M12.3 7.6a10.5 10.5 0 0 0 0 12.8M27.7 7.6a10.5 10.5 0 0 1 0 12.8" opacity=".6"/>
+  </g>
+</svg><div><strong>MADHAVAN V</strong><div class="sig-title">Senior Telecom Expert | Packet Core | IN Charging | OSS/BSS Service Assurance | Telecom Security</div></div></div>
+      <div class="footer-links">
+        <a href="/#about">About</a><a href="/#experience">Experience</a><a href="/blog/">Insights</a>
+        <a href="https://www.linkedin.com/in/madhavanvijayakumar/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/madhavan-vkm" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:madhavan.official@outlook.com">Email</a>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>© 2026 Madhavan V. All rights reserved.</span>
+      <span>Chennai, India · Open to opportunities across Europe</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
 </body>
 </html>

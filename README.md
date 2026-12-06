@@ -1,71 +1,39 @@
 # madhavan-vkm.github.io
 
-Executive profile and telecom insights site for **MADHAVAN V — Senior Telecom Expert | Packet Core | IN Charging | OSS/BSS Service Assurance | Telecom Security**.
+Personal profile site of **Madhavan V — Senior Telecom Expert | Packet Core | IN Charging | OSS/BSS Service Assurance | Telecom Security**.
 
-Built with Next.js 14 (App Router, static export), deployed to GitHub Pages by GitHub Actions.
-
-## Structure
-
-```
-content/blog/            Markdown articles (one .md file = one article)
-public/images/           Portrait (madhavan-v.jpg, blue studio background) and og-image.jpg (LinkedIn preview, 1200×630)
-src/data/profile.ts      ALL profile content: title, bio, experience, projects, skills, certifications
-src/app/                 Pages: home, /blog, /blog/[slug], sitemap.xml, robots.txt, 404
-src/components/          Header, footer, portrait, telecom line-art background, blog components
-.github/workflows/       Build + deploy to GitHub Pages
-```
+Plain static HTML/CSS/JS, so there is **no build step**. GitHub Pages serves the files exactly as they are.
 
 ## Publish to https://madhavan-vkm.github.io/
 
-1. Create a **public** GitHub repository named exactly `madhavan-vkm.github.io` under the `madhavan-vkm` account.
-2. Push this folder to the `main` branch:
+1. On GitHub (account `madhavan-vkm`), create a **public** repository named exactly `madhavan-vkm.github.io`.
+   If it already exists with the older Next.js project, delete all of its files first, including `.github/workflows/`.
+2. Upload **all files in this folder**, keeping the folders, to the `main` branch. On github.com you can use **Add file → Upload files** and drag in the extracted folder's contents. With git:
    ```bash
    git init
    git add .
-   git commit -m "Initial site"
+   git commit -m "Profile site"
    git branch -M main
    git remote add origin https://github.com/madhavan-vkm/madhavan-vkm.github.io.git
    git push -u origin main
    ```
-3. In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. The workflow builds and deploys on every push to `main` (≈2 minutes).
+3. In the repository, go to **Settings → Pages → Build and deployment → Source: Deploy from a branch**, then choose **Branch: main / (root)** and click **Save**.
+4. The site goes live at https://madhavan-vkm.github.io/ after about a minute.
 
-## Run locally
+## Structure
 
-Requires Node.js 18.17+ (20 LTS recommended).
-
-```bash
-npm install
-npm run dev      # http://localhost:3000
-npm run build    # static site written to ./out
+```
+index.html                 Home page
+blog/                      Insights index + one folder per article
+assets/css/style.css       Design system (light/dark themes)
+assets/js/main.js          Theme toggle, mobile menu, scroll reveal, blog filter
+images/                    Portrait, LinkedIn preview image, telecom photos
+favicon.svg                Telecom-tower logo
+sitemap.xml, robots.txt    For search engines
+.nojekyll                  Tells GitHub Pages to serve files as-is
 ```
 
-## Write a new article
+## Editing
 
-Add `content/blog/my-article.md`:
-
-```markdown
----
-title: "Article title"
-description: "One-sentence summary used on cards, Google and LinkedIn."
-date: 2026-12-15
-category: "Service Assurance"   # one of the categories below
-tags: ["5G", "OSS"]
-featured: false                 # true = shown as Featured Article on /blog
-draft: false                    # true = hidden from the site
----
-
-Your article in Markdown — headings, lists, tables, quotes and code are supported.
-```
-
-Categories: Telecom Insights · 5G Evolution · Core Network Architecture · Charging Systems · Service Assurance · Telecom Security · AI in Telecom · Automation in Telecom Operations
-
-Push to `main` and the article, the home-page teaser and `sitemap.xml` update automatically.
-
-## Update profile content
-
-Edit `src/data/profile.ts`. Replace the portrait (shown in the hero only) by overwriting `public/images/madhavan-v.jpg` (square, ≥ 1024 px). Regenerate `og-image.jpg` if the photo changes.
-
-## Content sources
-
-Profile content was merged from the 2026 Netherlands CV (primary), the 2026 Copilot resume and the 2026 "old" resume, with titles aligned to the LinkedIn profile `linkedin.com/in/madhavanvijayakumar`. Where sources disagreed, the latest CV was used.
+- **Text:** edit `index.html` directly. Every section is plain HTML.
+- **Photo:** replace `images/madhavan-v.jpg`, keeping the same file name. Use a square image of at least 1024 px.
