@@ -659,3 +659,8 @@ a.c-link:hover { background: rgba(91, 155, 213, 0.12); border-color: var(--teal)
 /* Executive primary button on dark backgrounds */
 .btn-primary { background: #ffffff; color: #0b1f3a; box-shadow: 0 10px 26px -14px rgba(0, 0, 0, 0.6); }
 .btn-primary:hover { background: #e8f0f9; }
+
+/* Operator grid: centre names within each cell */
+.clients li { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 70px; padding: 14px 12px; }
+.regions { display: block; text-align: center; margin-top: 22px; }
+.regions svg { display: inline-block; vertical-align: -3px; margin-right: 6px; }
