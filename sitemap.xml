@@ -2,8 +2,40 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://madhavan-vkm.github.io/</loc></url>
   <url><loc>https://madhavan-vkm.github.io/blog/</loc></url>
-  <url><loc>https://madhavan-vkm.github.io/blog/5g-network-slicing/</loc></url>
-  <url><loc>https://madhavan-vkm.github.io/blog/packet-core-evolution/</loc></url>
-  <url><loc>https://madhavan-vkm.github.io/blog/telecom-security-best-practices/</loc></url>
-  <url><loc>https://madhavan-vkm.github.io/blog/future-of-oss-bss/</loc></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/5g-registration-troubleshooting/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/ansible-vault-awx-secrets/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/5g-network-slicing/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/alarm-noise-reduction/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/nis2-mobile-operators/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/agentic-ai-network-operations/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/charging-revenue-assurance/</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/release-20-road-to-6g/</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/n8n-ansible-orchestration/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/rca-multivendor-framework/</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/suci-supi-subscriber-privacy/</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/packet-core-evolution/</loc><lastmod>2026-10-30</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/cloud-native-5g-core-kubernetes/</loc><lastmod>2026-10-22</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/kpi-design-service-assurance/</loc><lastmod>2026-10-19</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/ansible-pre-post-change-validation/</loc><lastmod>2026-10-18</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/predictive-maintenance-core-nodes/</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/zero-trust-telecom-oss/</loc><lastmod>2026-10-07</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/volte-call-failure-troubleshooting/</loc><lastmod>2026-10-05</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/nsa-to-sa-migration-lessons/</loc><lastmod>2026-10-02</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/ansible-inventory-multivendor-core/</loc><lastmod>2026-09-28</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/genai-noc-copilot-guardrails/</loc><lastmod>2026-09-27</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/telecom-security-best-practices/</loc><lastmod>2026-09-24</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/user-plane-throughput-troubleshooting/</loc><lastmod>2026-09-20</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/signalling-firewalls-ss7-diameter/</loc><lastmod>2026-09-18</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/probe-vs-telemetry-assurance/</loc><lastmod>2026-09-13</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/n8n-limitations-european-networks/</loc><lastmod>2026-09-10</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/ocs-to-chf-converged-charging/</loc><lastmod>2026-09-06</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/eu-ai-act-telecom-operations/</loc><lastmod>2026-09-04</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/diameter-troubleshooting-gx-gy-s6a/</loc><lastmod>2026-08-28</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/n8n-node-healthcheck-workflow/</loc><lastmod>2026-08-25</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/future-of-oss-bss/</loc><lastmod>2026-08-19</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/5g-advanced-release-19/</loc><lastmod>2026-08-17</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/sepp-n32-5g-roaming-security/</loc><lastmod>2026-08-16</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/pdu-session-failure-troubleshooting/</loc><lastmod>2026-08-14</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/ansible-safe-playbooks-live-nodes/</loc><lastmod>2026-08-05</lastmod></url>
+  <url><loc>https://madhavan-vkm.github.io/blog/aiops-noc-where-ml-helps/</loc><lastmod>2026-08-03</lastmod></url>
 </urlset>
