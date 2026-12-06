@@ -664,3 +664,7 @@ a.c-link:hover { background: rgba(91, 155, 213, 0.12); border-color: var(--teal)
 .clients li { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 70px; padding: 14px 12px; }
 .regions { display: block; text-align: center; margin-top: 22px; }
 .regions svg { display: inline-block; vertical-align: -3px; margin-right: 6px; }
+
+/* Footer: keep the professional title on one line */
+.footer-sig .sig-title { max-width: none; white-space: nowrap; }
+@media (max-width: 760px) { .footer-sig .sig-title { white-space: normal; font-size: 13px; } }
